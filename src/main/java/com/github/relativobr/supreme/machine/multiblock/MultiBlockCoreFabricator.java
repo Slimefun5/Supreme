@@ -12,13 +12,13 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.attributes.NotPlaceable;
 import io.github.thebusybiscuit.slimefun5.core.multiblocks.MultiBlockMachine;
 import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.utils.SlimefunUtils;
 import java.util.List;
 import javax.annotation.ParametersAreNonnullByDefault;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import io.github.thebusybiscuit.slimefun5.libraries.keys.NamespacedKey;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.block.Dispenser;
@@ -86,7 +86,7 @@ public class MultiBlockCoreFabricator extends MultiBlockMachine implements NotPl
           for (int i = 0; i < inv.getContents().length; i++) {
             ItemStack item = inv.getItem(i);
             if (item != null) {
-              ItemUtils.consumeItem(item, input[i].getAmount(), false);
+              InventoryCompat.consumeSlot(inv, i, input[i].getAmount(), false);
             }
           }
 
