@@ -178,7 +178,7 @@ public class MobTechCollector extends SimpleItemWithLargeContainerMachine {
 
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD));
+    return MaterialCompat.stack(XMaterial.IRON_SWORD);
   }
 
   public final MobTechCollector setMobRange(int value) {

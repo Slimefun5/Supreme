@@ -28,7 +28,7 @@ public class ElectricGearFabricator extends GenericMachine {
   public static final SlimefunItemStack ELECTRIC_GEAR_MACHINE = new SupremeItemStack("SUPREME_ELECTRIC_GEAR_I", MaterialCompat.safe(XMaterial.SMITHING_TABLE));
 
   public static final ItemStack[] RECIPE_ELECTRIC_GEAR_MACHINE = new ItemStack[]{
-      new ItemStack(MaterialCompat.safe(XMaterial.ENCHANTING_TABLE)), new ItemStack(MaterialCompat.safe(XMaterial.ANVIL)), new ItemStack(MaterialCompat.safe(XMaterial.SMITHING_TABLE)),
+      MaterialCompat.stack(XMaterial.ENCHANTING_TABLE), MaterialCompat.stack(XMaterial.ANVIL), MaterialCompat.stack(XMaterial.SMITHING_TABLE),
       SupremeComponents.PETRIFIER_MACHINE.item(), SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.PETRIFIER_MACHINE.item(),
       SlimefunItems.ELECTRIC_MOTOR.item(), SlimefunItems.CARBONADO_EDGED_CAPACITOR.item(), SlimefunItems.ELECTRIC_MOTOR.item()};
 

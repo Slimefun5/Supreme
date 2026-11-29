@@ -124,11 +124,11 @@ public class MobTech extends SlimefunItem implements Radioactive, NotPlaceable {
   private static ItemStack getItemStackMobTechSimpleRobotic(MobTechGeneric mobTech) {
     ItemStack itemStack = null;
     if (mobTech.getId().contains("_BEE")) {
-      itemStack = new ItemStack(MaterialCompat.safe(XMaterial.HONEYCOMB));
+      itemStack = MaterialCompat.stack(XMaterial.HONEYCOMB);
     } else if (mobTech.getId().contains("_GOLEM")) {
-      itemStack = new ItemStack(MaterialCompat.safe(XMaterial.POPPY));
+      itemStack = MaterialCompat.stack(XMaterial.POPPY);
     } else if (mobTech.getId().contains("_ZOMBIE")) {
-      itemStack = new ItemStack(MaterialCompat.safe(XMaterial.ROTTEN_FLESH));
+      itemStack = MaterialCompat.stack(XMaterial.ROTTEN_FLESH);
     }
     return itemStack;
   }

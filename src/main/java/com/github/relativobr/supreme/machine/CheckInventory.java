@@ -51,9 +51,9 @@ public class CheckInventory extends SlimefunItem implements InventoryBlock {
       "&fall faces are being considered (find first)", "&fif found, this block will light up", "",
       "", UtilEnergy.energyPowerPerSecond(0), "", "&3Supreme Machine");
   private static final ItemStack[] RECIPE_CHECK_INVENTORY = new ItemStack[]{SupremeComponents.ALLOY_AURUM.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE_LAMP)), SupremeComponents.ALLOY_AURUM.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
-      SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE_BLOCK)),
-      new ItemStack(MaterialCompat.safe(XMaterial.COMPARATOR)), new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE_BLOCK))};
+      MaterialCompat.stack(XMaterial.REDSTONE_LAMP), SupremeComponents.ALLOY_AURUM.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
+      SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), MaterialCompat.stack(XMaterial.REDSTONE_BLOCK),
+      MaterialCompat.stack(XMaterial.COMPARATOR), MaterialCompat.stack(XMaterial.REDSTONE_BLOCK)};
 
   public static void setup(Supreme plugin) {
 

@@ -140,7 +140,7 @@ public class SupremeComponents {
   public static final SlimefunItemStack SYNTHETIC_AMETHYST = new SupremeItemStack("SUPREME_SYNTHETIC_AMETHYST", MaterialCompat.safe(XMaterial.PURPLE_DYE));
   public static final ItemStack[] RECIPE_SYNTHETIC_AMETHYST = {SlimefunItems.SYNTHETIC_SAPPHIRE.item(),
       SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.SYNTHETIC_SAPPHIRE.item(), SlimefunItems.MAGIC_LUMP_3.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.AMETHYST_SHARD)), SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.SYNTHETIC_SAPPHIRE.item(),
+      MaterialCompat.stack(XMaterial.AMETHYST_SHARD), SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.SYNTHETIC_SAPPHIRE.item(),
       SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.SYNTHETIC_SAPPHIRE.item()};
 
   public static final SlimefunItemStack SYNTHETIC_RUBY = new SupremeItemStack("SUPREME_SYNTHETIC_RUBY", MaterialCompat.safe(XMaterial.PINK_DYE));
@@ -228,15 +228,15 @@ public class SupremeComponents {
       SupremeComponents.CENTER_CARD_ADVANCED.item(), SlimefunItems.REINFORCED_PLATE.item()};
 
   public static final SlimefunItemStack DUST_NETHERITE = new SupremeItemStack("SUPREME_DUST_NETHERITE", MaterialCompat.safe(XMaterial.MELON_SEEDS));
-  public static final ItemStack[] RECIPE_DUST_NETHERITE = new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.NETHERITE_INGOT)), null,
+  public static final ItemStack[] RECIPE_DUST_NETHERITE = new ItemStack[]{MaterialCompat.stack(XMaterial.NETHERITE_INGOT), null,
       null, null, null, null, null, null, null};
 
   public static final SlimefunItemStack DUST_GLOW_INK = new SupremeItemStack("SUPREME_DUST_GLOW_INK", MaterialCompat.safe(XMaterial.PUMPKIN_SEEDS));
-  public static final ItemStack[] RECIPE_DUST_GLOW_INK = new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.GLOW_INK_SAC)), null,
+  public static final ItemStack[] RECIPE_DUST_GLOW_INK = new ItemStack[]{MaterialCompat.stack(XMaterial.GLOW_INK_SAC), null,
       null, null, null, null, null, null, null};
 
   public static final SlimefunItemStack DUST_AMETHYST = new SupremeItemStack("SUPREME_DUST_AMETHYST", MaterialCompat.safe(XMaterial.BEETROOT_SEEDS));
-  public static final ItemStack[] RECIPE_DUST_AMETHYST = new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.AMETHYST_SHARD)), null,
+  public static final ItemStack[] RECIPE_DUST_AMETHYST = new ItemStack[]{MaterialCompat.stack(XMaterial.AMETHYST_SHARD), null,
       null, null, null, null, null, null, null};
 
   public static final SlimefunItemStack EMPTY_MOBTECH = new SupremeItemStack("SUPREME_EMPTY_MOBTECH", MaterialCompat.safe(XMaterial.FIRE_CHARGE));

@@ -42,34 +42,34 @@ public class ElectricCrafter extends GenericMachine {
       new ItemStack[]{SlimefunItems.ZINC_INGOT.item(), SlimefunItems.SULFATE.item(),
           SlimefunItems.COPPER_INGOT.item(), SlimefunItems.ZINC_INGOT.item(),
           SlimefunItems.SULFATE.item(), SlimefunItems.COPPER_INGOT.item(),
-          new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE)), null, null}, new SlimefunItemStack(SlimefunItems.BATTERY, 1).item());
+          MaterialCompat.stack(XMaterial.REDSTONE), null, null}, new SlimefunItemStack(SlimefunItems.BATTERY, 1).item());
   public static final AbstractItemRecipe RECIPE_BLAZE_POWDER = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_ROD)), null, null, null, null, null, null, null, null},
-      new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER), 2));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.BLAZE_ROD), null, null, null, null, null, null, null, null},
+      MaterialCompat.stack(XMaterial.BLAZE_POWDER, 2));
   public static final AbstractItemRecipe RECIPE_ENDER_EYE = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)), new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL)), null, null, null, null,
-          null, null, null}, new ItemStack(MaterialCompat.safe(XMaterial.ENDER_EYE), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.BLAZE_POWDER), MaterialCompat.stack(XMaterial.ENDER_PEARL), null, null, null, null,
+          null, null, null}, MaterialCompat.stack(XMaterial.ENDER_EYE, 1));
   public static final AbstractItemRecipe RECIPE_GLASS_BOTTLE = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.GLASS)), new ItemStack(MaterialCompat.safe(XMaterial.GLASS)), new ItemStack(MaterialCompat.safe(XMaterial.GLASS)), null,
-          null, null, null, null, null}, new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), 3));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.GLASS), MaterialCompat.stack(XMaterial.GLASS), MaterialCompat.stack(XMaterial.GLASS), null,
+          null, null, null, null, null}, MaterialCompat.stack(XMaterial.GLASS_BOTTLE, 3));
   public static final AbstractItemRecipe RECIPE_FISHING_ROD = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.STICK)), new ItemStack(MaterialCompat.safe(XMaterial.STRING)), new ItemStack(MaterialCompat.safe(XMaterial.STRING)),
-          new ItemStack(MaterialCompat.safe(XMaterial.STICK)), null, null, null, null, null}, new ItemStack(MaterialCompat.safe(XMaterial.FISHING_ROD), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.STICK), MaterialCompat.stack(XMaterial.STRING), MaterialCompat.stack(XMaterial.STRING),
+          MaterialCompat.stack(XMaterial.STICK), null, null, null, null, null}, MaterialCompat.stack(XMaterial.FISHING_ROD, 1));
   public static final AbstractItemRecipe RECIPE_FLINT_AND_STEEL = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), new ItemStack(MaterialCompat.safe(XMaterial.FLINT)), null, null, null, null, null,
-          null, null}, new ItemStack(MaterialCompat.safe(XMaterial.FLINT_AND_STEEL), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.IRON_INGOT), MaterialCompat.stack(XMaterial.FLINT), null, null, null, null, null,
+          null, null}, MaterialCompat.stack(XMaterial.FLINT_AND_STEEL, 1));
   public static final AbstractItemRecipe RECIPE_SHEARS = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)),
-          new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), null, null, null, null, null, null}, new ItemStack(MaterialCompat.safe(XMaterial.SHEARS), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.IRON_INGOT), MaterialCompat.stack(XMaterial.IRON_INGOT),
+          MaterialCompat.stack(XMaterial.IRON_INGOT), null, null, null, null, null, null}, MaterialCompat.stack(XMaterial.SHEARS, 1));
   public static final AbstractItemRecipe RECIPE_IRON_SWORD = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.STICK)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)),
-          new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), null, null, null, null, null, null},
-      new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.STICK), MaterialCompat.stack(XMaterial.IRON_INGOT),
+          MaterialCompat.stack(XMaterial.IRON_INGOT), null, null, null, null, null, null},
+      MaterialCompat.stack(XMaterial.IRON_SWORD, 1));
   public static final AbstractItemRecipe RECIPE_BARREL = new AbstractItemRecipe(
-      new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS)), new ItemStack(MaterialCompat.safe(XMaterial.OAK_SLAB)),
-          new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS)), new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS)), null,
-          new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS)), new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS)), new ItemStack(MaterialCompat.safe(XMaterial.OAK_SLAB)),
-          new ItemStack(MaterialCompat.safe(XMaterial.OAK_PLANKS))}, new ItemStack(MaterialCompat.safe(XMaterial.BARREL), 1));
+      new ItemStack[]{MaterialCompat.stack(XMaterial.OAK_PLANKS), MaterialCompat.stack(XMaterial.OAK_SLAB),
+          MaterialCompat.stack(XMaterial.OAK_PLANKS), MaterialCompat.stack(XMaterial.OAK_PLANKS), null,
+          MaterialCompat.stack(XMaterial.OAK_PLANKS), MaterialCompat.stack(XMaterial.OAK_PLANKS), MaterialCompat.stack(XMaterial.OAK_SLAB),
+          MaterialCompat.stack(XMaterial.OAK_PLANKS)}, MaterialCompat.stack(XMaterial.BARREL, 1));
   public static final AbstractItemRecipe RECIPE_SYNTHETIC_AMETHYST = new AbstractItemRecipe(
       SupremeComponents.RECIPE_SYNTHETIC_AMETHYST, SupremeComponents.SYNTHETIC_AMETHYST.item());
   public static final AbstractItemRecipe RECIPE_SYNTHETIC_RUBY = new AbstractItemRecipe(

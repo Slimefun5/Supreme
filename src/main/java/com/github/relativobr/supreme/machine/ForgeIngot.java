@@ -23,7 +23,7 @@ public class ForgeIngot extends SimpleItemWithLargeContainerMachine {
 
   public static final SlimefunItemStack FORGE_INGOT_MACHINE = new SupremeItemStack("SUPREME_FORGE_INGOT_I", MaterialCompat.safe(XMaterial.BLAST_FURNACE));
   public static final ItemStack[] RECIPE_FORGE_INGOT_MACHINE = new ItemStack[]{SupremeComponents.RUSTLESS_MACHINE.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.BLAST_FURNACE)), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
+      MaterialCompat.stack(XMaterial.BLAST_FURNACE), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.PETRIFIER_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), SlimefunItems.ELECTRIC_INGOT_FACTORY_3.item(),
       SlimefunItems.ELECTRIC_SMELTERY_2.item(), SlimefunItems.CARBON_PRESS_3.item()};
 
@@ -51,7 +51,7 @@ public class ForgeIngot extends SimpleItemWithLargeContainerMachine {
       new SlimefunItemStack(SlimefunItems.MAGNESIUM_DUST, 32).item(),
       new SlimefunItemStack(SlimefunItems.MAGNESIUM_INGOT, 32).item());
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_IRON = new AbstractItemRecipe(
-      new SlimefunItemStack(SlimefunItems.IRON_DUST, 32).item(), new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT), 32));
+      new SlimefunItemStack(SlimefunItems.IRON_DUST, 32).item(), MaterialCompat.stack(XMaterial.IRON_INGOT, 32));
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_TIN = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.TIN_DUST, 32).item(), new SlimefunItemStack(SlimefunItems.TIN_INGOT, 32).item());
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_ZINC = new AbstractItemRecipe(
@@ -84,11 +84,11 @@ public class ForgeIngot extends SimpleItemWithLargeContainerMachine {
       new SlimefunItemStack(SlimefunItems.STEEL_INGOT, 32).item(),
       new SlimefunItemStack(SlimefunItems.DAMASCUS_STEEL_INGOT, 16).item());
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_SILICON = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.QUARTZ_BLOCK), 32), new SlimefunItemStack(SlimefunItems.SILICON, 32).item());
+      MaterialCompat.stack(XMaterial.QUARTZ_BLOCK, 32), new SlimefunItemStack(SlimefunItems.SILICON, 32).item());
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_FERROSILICON = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.SILICON, 32).item(), new SlimefunItemStack(SlimefunItems.FERROSILICON, 16).item());
   public static final AbstractItemRecipe RECIPE_FORGE_INGOT_SULFATE = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.NETHERRACK), 64), new SlimefunItemStack(SlimefunItems.SULFATE, 8).item());
+      MaterialCompat.stack(XMaterial.NETHERRACK, 64), new SlimefunItemStack(SlimefunItems.SULFATE, 8).item());
 
   public ForgeIngot(ItemGroup category, SlimefunItemStack item, RecipeType recipeType, ItemStack[] recipe) {
     super(category, item, recipeType, recipe);

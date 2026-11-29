@@ -43,7 +43,7 @@ public class VirtualAquarium extends SimpleItemWithLargeContainerMachine {
 
   public static final SlimefunItemStack VIRTUAL_AQUARIUM_MACHINE = new SupremeItemStack("SUPREME_VIRTUAL_AQUARIUM_I", MaterialCompat.safe(XMaterial.DARK_PRISMARINE));
   public static final ItemStack[] RECIPE_VIRTUAL_AQUARIUM_MACHINE = new ItemStack[]{SupremeComponents.SYNTHETIC_RUBY.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.FISHING_ROD)), SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
+      MaterialCompat.stack(XMaterial.FISHING_ROD), SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.PETRIFIER_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), SupremeComponents.ADAMANTIUM_PLATE.item(),
       SlimefunItems.PROGRAMMABLE_ANDROID_2_FISHERMAN.item(), SupremeComponents.ADAMANTIUM_PLATE.item()};
 
@@ -71,22 +71,22 @@ public class VirtualAquarium extends SimpleItemWithLargeContainerMachine {
   @Override
   protected void registerDefaultRecipes() {
     this.recipes.clear();
-    this.addProduce(new VirtualAquariumMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.FISHING_ROD)),
-        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.SPONGE), 2), new ItemStack(MaterialCompat.safe(XMaterial.SEA_LANTERN), 2),
-            new ItemStack(MaterialCompat.safe(XMaterial.COD), 20), new ItemStack(MaterialCompat.safe(XMaterial.SALMON), 20),
-            new ItemStack(MaterialCompat.safe(XMaterial.TROPICAL_FISH), 20), new ItemStack(MaterialCompat.safe(XMaterial.INK_SAC), 20),
-            new ItemStack(MaterialCompat.safe(XMaterial.NAUTILUS_SHELL), 6), new ItemStack(MaterialCompat.safe(XMaterial.STICK), 5),
-            new ItemStack(MaterialCompat.safe(XMaterial.STRING), 5)}));
-    this.addProduce(new VirtualAquariumMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.TRIDENT)),
-        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.SPONGE), 10), new ItemStack(MaterialCompat.safe(XMaterial.SEA_LANTERN), 10),
-            new ItemStack(MaterialCompat.safe(XMaterial.COD), 5), new ItemStack(MaterialCompat.safe(XMaterial.SALMON), 5), new ItemStack(MaterialCompat.safe(XMaterial.TROPICAL_FISH), 5),
-            new ItemStack(MaterialCompat.safe(XMaterial.INK_SAC), 5), new ItemStack(MaterialCompat.safe(XMaterial.NAUTILUS_SHELL), 20),
-            new ItemStack(MaterialCompat.safe(XMaterial.STICK), 20), new ItemStack(MaterialCompat.safe(XMaterial.STRING), 20)}));
-    this.addProduce(new VirtualAquariumMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GOLDEN_HOE)),
-        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.SPONGE), 1), new ItemStack(MaterialCompat.safe(XMaterial.SEA_LANTERN), 1),
-            new ItemStack(MaterialCompat.safe(XMaterial.COD), 3), new ItemStack(MaterialCompat.safe(XMaterial.SALMON), 3), new ItemStack(MaterialCompat.safe(XMaterial.TROPICAL_FISH), 2),
-            new ItemStack(MaterialCompat.safe(XMaterial.INK_SAC), 2), new ItemStack(MaterialCompat.safe(XMaterial.NAUTILUS_SHELL), 5),
-            new ItemStack(MaterialCompat.safe(XMaterial.STICK), 50), new ItemStack(MaterialCompat.safe(XMaterial.STRING), 33)}));
+    this.addProduce(new VirtualAquariumMachineRecipe(MaterialCompat.stack(XMaterial.FISHING_ROD),
+        new ItemStack[]{MaterialCompat.stack(XMaterial.SPONGE, 2), MaterialCompat.stack(XMaterial.SEA_LANTERN, 2),
+            MaterialCompat.stack(XMaterial.COD, 20), MaterialCompat.stack(XMaterial.SALMON, 20),
+            MaterialCompat.stack(XMaterial.TROPICAL_FISH, 20), MaterialCompat.stack(XMaterial.INK_SAC, 20),
+            MaterialCompat.stack(XMaterial.NAUTILUS_SHELL, 6), MaterialCompat.stack(XMaterial.STICK, 5),
+            MaterialCompat.stack(XMaterial.STRING, 5)}));
+    this.addProduce(new VirtualAquariumMachineRecipe(MaterialCompat.stack(XMaterial.TRIDENT),
+        new ItemStack[]{MaterialCompat.stack(XMaterial.SPONGE, 10), MaterialCompat.stack(XMaterial.SEA_LANTERN, 10),
+            MaterialCompat.stack(XMaterial.COD, 5), MaterialCompat.stack(XMaterial.SALMON, 5), MaterialCompat.stack(XMaterial.TROPICAL_FISH, 5),
+            MaterialCompat.stack(XMaterial.INK_SAC, 5), MaterialCompat.stack(XMaterial.NAUTILUS_SHELL, 20),
+            MaterialCompat.stack(XMaterial.STICK, 20), MaterialCompat.stack(XMaterial.STRING, 20)}));
+    this.addProduce(new VirtualAquariumMachineRecipe(MaterialCompat.stack(XMaterial.GOLDEN_HOE),
+        new ItemStack[]{MaterialCompat.stack(XMaterial.SPONGE, 1), MaterialCompat.stack(XMaterial.SEA_LANTERN, 1),
+            MaterialCompat.stack(XMaterial.COD, 3), MaterialCompat.stack(XMaterial.SALMON, 3), MaterialCompat.stack(XMaterial.TROPICAL_FISH, 2),
+            MaterialCompat.stack(XMaterial.INK_SAC, 2), MaterialCompat.stack(XMaterial.NAUTILUS_SHELL, 5),
+            MaterialCompat.stack(XMaterial.STICK, 50), MaterialCompat.stack(XMaterial.STRING, 33)}));
 
   }
 
@@ -217,7 +217,7 @@ public class VirtualAquarium extends SimpleItemWithLargeContainerMachine {
 
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.FISHING_ROD));
+    return MaterialCompat.stack(XMaterial.FISHING_ROD);
   }
 
 

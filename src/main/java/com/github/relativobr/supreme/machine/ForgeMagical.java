@@ -23,7 +23,7 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
 
   public static final SlimefunItemStack FORGE_MAGICAL_MACHINE = new SupremeItemStack("SUPREME_FORGE_MAGICAL_I", MaterialCompat.safe(XMaterial.ENCHANTING_TABLE));
   public static final ItemStack[] RECIPE_FORGE_MAGICAL_MACHINE = new ItemStack[]{SupremeComponents.RUSTLESS_MACHINE.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.ENCHANTING_TABLE)), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
+      MaterialCompat.stack(XMaterial.ENCHANTING_TABLE), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), SlimefunItems.ELECTRIC_GOLD_PAN_3.item(),
       SlimefunItems.PROGRAMMABLE_ANDROID_3.item(), SlimefunItems.ELECTRIC_ORE_GRINDER_3.item()};
 
@@ -40,38 +40,38 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
       SupremeCetrus.CETRUS_LUMIUM.item(), SupremeComponents.CRYSTALLIZER_MACHINE.item()};
 
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_GRAVEL = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.COBBLESTONE), 32), new ItemStack(MaterialCompat.safe(XMaterial.GRAVEL), 32));
+      MaterialCompat.stack(XMaterial.COBBLESTONE, 32), MaterialCompat.stack(XMaterial.GRAVEL, 32));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SAND = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.GRAVEL), 32), new ItemStack(MaterialCompat.safe(XMaterial.SAND), 16));
+      MaterialCompat.stack(XMaterial.GRAVEL, 32), MaterialCompat.stack(XMaterial.SAND, 16));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SOUL_SAND = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.SAND), 32), new ItemStack(MaterialCompat.safe(XMaterial.SOUL_SAND), 16));
+      MaterialCompat.stack(XMaterial.SAND, 32), MaterialCompat.stack(XMaterial.SOUL_SAND, 16));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_QUARTZ = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.SOUL_SAND), 32), new ItemStack(MaterialCompat.safe(XMaterial.QUARTZ), 32));
+      MaterialCompat.stack(XMaterial.SOUL_SAND, 32), MaterialCompat.stack(XMaterial.QUARTZ, 32));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_NETHERRACK = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.STONE), 32), new ItemStack(MaterialCompat.safe(XMaterial.NETHERRACK), 32));
+      MaterialCompat.stack(XMaterial.STONE, 32), MaterialCompat.stack(XMaterial.NETHERRACK, 32));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_NETHER_WART = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.WHEAT), 32), new ItemStack(MaterialCompat.safe(XMaterial.NETHER_WART), 16));
+      MaterialCompat.stack(XMaterial.WHEAT, 32), MaterialCompat.stack(XMaterial.NETHER_WART, 16));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_MAGICLUMP_1 = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.NETHER_WART), 32), new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_1, 32).item());
+      MaterialCompat.stack(XMaterial.NETHER_WART, 32), new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_1, 32).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_MAGICLUMP_2 = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_1, 32).item(), new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_2, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_MAGICLUMP_3 = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_2, 32).item(), new SlimefunItemStack(SlimefunItems.MAGIC_LUMP_3, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_ENDER_EYE = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL), 16), new ItemStack(MaterialCompat.safe(XMaterial.ENDER_EYE), 8));
+      MaterialCompat.stack(XMaterial.ENDER_PEARL, 16), MaterialCompat.stack(XMaterial.ENDER_EYE, 8));
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_ENDERLUMP_1 = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.ENDER_EYE), 32), new SlimefunItemStack(SlimefunItems.ENDER_LUMP_1, 32).item());
+      MaterialCompat.stack(XMaterial.ENDER_EYE, 32), new SlimefunItemStack(SlimefunItems.ENDER_LUMP_1, 32).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_ENDERLUMP_2 = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.ENDER_LUMP_1, 32).item(), new SlimefunItemStack(SlimefunItems.ENDER_LUMP_2, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_ENDERLUMP_3 = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.ENDER_LUMP_2, 32).item(), new SlimefunItemStack(SlimefunItems.ENDER_LUMP_3, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SYNTHETIC_SAPPHIRE = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.LAPIS_LAZULI), 32), new SlimefunItemStack(SlimefunItems.SYNTHETIC_SAPPHIRE, 8).item());
+      MaterialCompat.stack(XMaterial.LAPIS_LAZULI, 32), new SlimefunItemStack(SlimefunItems.SYNTHETIC_SAPPHIRE, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_SYNTHETIC_EMERALD = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.SYNTHETIC_SAPPHIRE, 32).item(),
       new SlimefunItemStack(SlimefunItems.SYNTHETIC_EMERALD, 16).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_CARBON = new AbstractItemRecipe(
-      new ItemStack(MaterialCompat.safe(XMaterial.COAL), 32), new SlimefunItemStack(SlimefunItems.CARBON, 8).item());
+      MaterialCompat.stack(XMaterial.COAL, 32), new SlimefunItemStack(SlimefunItems.CARBON, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_COMPRESSED_CARBON = new AbstractItemRecipe(
       new SlimefunItemStack(SlimefunItems.CARBON, 32).item(), new SlimefunItemStack(SlimefunItems.COMPRESSED_CARBON, 8).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_CARBON_CHUNK = new AbstractItemRecipe(

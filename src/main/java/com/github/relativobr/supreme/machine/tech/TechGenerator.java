@@ -58,7 +58,7 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
   public static final ItemStack[] RECIPE_TECH_GENERATOR = {SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
       SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.LOOM)), SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
+      MaterialCompat.stack(XMaterial.LOOM), SlimefunItems.REINFORCED_ALLOY_INGOT.item(),
       SupremeComponents.CARRIAGE_MACHINE.item(),
       SlimefunItems.HEATING_COIL.item(), SupremeComponents.CARRIAGE_MACHINE.item()};
 

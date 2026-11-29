@@ -35,11 +35,11 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
   @ParametersAreNonnullByDefault
   public MultiBlockMagicalFabricator() {
     super(ItemGroups.MACHINES_CATEGORY, MAGICAL_FABRICATOR,
-        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN)), new ItemStack(MaterialCompat.safe(XMaterial.PURPLE_STAINED_GLASS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_BARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.IRON_TRAPDOOR)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_BARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.NETHERITE_BLOCK)), new ItemStack(MaterialCompat.safe(XMaterial.DISPENSER)),
-            new ItemStack(MaterialCompat.safe(XMaterial.NETHERITE_BLOCK))}, new ItemStack[0], BlockFace.SELF);
+        new ItemStack[]{MaterialCompat.stack(XMaterial.CRYING_OBSIDIAN), MaterialCompat.stack(XMaterial.PURPLE_STAINED_GLASS),
+            MaterialCompat.stack(XMaterial.CRYING_OBSIDIAN), MaterialCompat.stack(XMaterial.IRON_BARS),
+            MaterialCompat.stack(XMaterial.IRON_TRAPDOOR), MaterialCompat.stack(XMaterial.IRON_BARS),
+            MaterialCompat.stack(XMaterial.NETHERITE_BLOCK), MaterialCompat.stack(XMaterial.DISPENSER),
+            MaterialCompat.stack(XMaterial.NETHERITE_BLOCK)}, new ItemStack[0], BlockFace.SELF);
     setGuideType("machines");
   }
 

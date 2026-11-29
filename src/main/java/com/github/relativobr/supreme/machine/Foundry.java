@@ -79,7 +79,7 @@ public class Foundry extends GenericMachine {
 			new ItemStack[]{RESOURCE_CORE_GOLD.item(), RESOURCE_CORE_GOLD.item(), RESOURCE_CORE_GOLD.item(),
 					RESOURCE_CORE_APPLE.item(), RESOURCE_CORE_APPLE.item(), RESOURCE_CORE_APPLE.item(),
 					RESOURCE_CORE_GOLD.item(), RESOURCE_CORE_GOLD.item(), RESOURCE_CORE_GOLD.item()},
-			new ItemStack(MaterialCompat.safe(XMaterial.ENCHANTED_GOLDEN_APPLE), 64));
+			MaterialCompat.stack(XMaterial.ENCHANTED_GOLDEN_APPLE, 64));
 	public static final AbstractItemRecipe RECIPE_SOLAR_PANEL = new AbstractItemRecipe(
 			new ItemStack[]{RESOURCE_CORE_QUARTZ.item(), RESOURCE_CORE_QUARTZ.item(), RESOURCE_CORE_QUARTZ.item(),
 					RESOURCE_CORE_STRING.item(), RESOURCE_CORE_STRING.item(), RESOURCE_CORE_STRING.item(),

@@ -20,14 +20,14 @@ public class SupremeQuarry {
 
   public static final SlimefunItemStack STONE_QUARRY = new SupremeItemStack("SUPREME_STONE_QUARRY", "139ac257f4e04adc6ab3e46fd3b28749e866faa9ce6a1d6d526e0e3864d9222");
   public static final ItemStack[] RECIPE_STONE_QUARRY = new ItemStack[]{SupremeComponents.ADAMANTIUM_PLATE.item(),
-      SupremeComponents.INDUCTIVE_MACHINE.item(), SupremeComponents.ADAMANTIUM_PLATE.item(), new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_PICKAXE)),
-      SlimefunItems.PROGRAMMABLE_ANDROID_MINER.item(), new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_PICKAXE)),
+      SupremeComponents.INDUCTIVE_MACHINE.item(), SupremeComponents.ADAMANTIUM_PLATE.item(), MaterialCompat.stack(XMaterial.DIAMOND_PICKAXE),
+      SlimefunItems.PROGRAMMABLE_ANDROID_MINER.item(), MaterialCompat.stack(XMaterial.DIAMOND_PICKAXE),
       SupremeComponents.ADAMANTIUM_PLATE.item(), SlimefunItems.COAL_GENERATOR.item(), SupremeComponents.ADAMANTIUM_PLATE.item()};
 
   public static final SlimefunItemStack COAL_QUARRY = new SupremeItemStack("SUPREME_COAL_QUARRY", "579ee734b739c0d19546d5b4b049c01a055506cc00b0cfcbf177883d2c814c04");
   public static final ItemStack[] RECIPE_COAL_QUARRY = new ItemStack[]{SupremeCetrus.CETRUS_IGNIS.item(),
-      SupremeComponents.ALLOY_PLATINUM.item(), SupremeCetrus.CETRUS_IGNIS.item(), new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_PICKAXE)),
-      SupremeQuarry.STONE_QUARRY.item(), new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_PICKAXE)), SlimefunItems.COAL_GENERATOR.item(),
+      SupremeComponents.ALLOY_PLATINUM.item(), SupremeCetrus.CETRUS_IGNIS.item(), MaterialCompat.stack(XMaterial.DIAMOND_PICKAXE),
+      SupremeQuarry.STONE_QUARRY.item(), MaterialCompat.stack(XMaterial.DIAMOND_PICKAXE), SlimefunItems.COAL_GENERATOR.item(),
       SlimefunItems.GEO_MINER.item(), SlimefunItems.LARGE_CAPACITOR.item()};
 
   public static final SlimefunItemStack IRON_QUARRY = new SupremeItemStack("SUPREME_IRON_QUARRY", "f8eecae423359d3f5efd1063a9a7bcfaa43839d75d3b223c808df7961dd173d0");

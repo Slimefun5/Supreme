@@ -47,7 +47,7 @@ public class MobCollector extends SimpleItemWithLargeContainerMachine {
 
   public static final SlimefunItemStack MOB_COLLECTOR_MACHINE = new SupremeItemStack("SUPREME_MOB_COLLECTOR_MACHINE_I", MaterialCompat.safe(XMaterial.RESPAWN_ANCHOR));
   public static final ItemStack[] RECIPE_MOB_COLLECTOR_MACHINE = new ItemStack[]{SupremeComponents.RUSTLESS_MACHINE.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.RESPAWN_ANCHOR)), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
+      MaterialCompat.stack(XMaterial.RESPAWN_ANCHOR), SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.INDUCTIVE_MACHINE.item(),
       SupremeComponents.SYNTHETIC_RUBY.item(), SupremeComponents.INDUCTIVE_MACHINE.item(), SupremeComponents.ADAMANTIUM_PLATE.item(),
       SlimefunItems.PROGRAMMABLE_ANDROID_3_BUTCHER.item(), SupremeComponents.ADAMANTIUM_PLATE.item()};
 
@@ -80,181 +80,181 @@ public class MobCollector extends SimpleItemWithLargeContainerMachine {
     boolean customBc = supremeOptions.isCustomBc();
     this.recipes.clear();
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
-            new ItemStack(MaterialCompat.safe(XMaterial.HONEY_BOTTLE), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
+            MaterialCompat.stack(XMaterial.HONEY_BOTTLE, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "BEE")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
-            new ItemStack(MaterialCompat.safe(XMaterial.INK_SAC), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
+            MaterialCompat.stack(XMaterial.INK_SAC, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "SQUID")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
-            new ItemStack(MaterialCompat.safe(XMaterial.GLOW_INK_SAC), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
+            MaterialCompat.stack(XMaterial.GLOW_INK_SAC, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "GLOW_SQUID")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
             new SlimefunItemStack(SlimefunItems.FILLED_FLASK_OF_KNOWLEDGE, this.getSpeed()).item(),
             (n) -> CompatUtils.isEntityType(n, "WITHER")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
-            new ItemStack(MaterialCompat.safe(XMaterial.DRAGON_BREATH), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
+            MaterialCompat.stack(XMaterial.DRAGON_BREATH, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "ENDER_DRAGON")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.HONEYCOMB), this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "BEE")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.WHITE_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.HONEYCOMB, this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "BEE")));
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.WHITE_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.WHITE));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.ORANGE_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.ORANGE_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.ORANGE));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.MAGENTA_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.MAGENTA_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.MAGENTA));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.LIGHT_BLUE_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.LIGHT_BLUE_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.LIGHT_BLUE));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.YELLOW_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.YELLOW_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.YELLOW));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.LIME_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.LIME_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.LIME));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.PINK_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.PINK_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.PINK));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.GRAY_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.GRAY_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.GRAY));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.LIGHT_GRAY_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.LIGHT_GRAY_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.LIGHT_GRAY));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.CYAN_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.CYAN_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.CYAN));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.PURPLE_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.PURPLE_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.PURPLE));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.BLUE_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.BLUE_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.BLUE));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.BROWN_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.BROWN_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.BROWN));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.GREEN_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.GREEN_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.GREEN));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.RED_WOOL), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+            MaterialCompat.stack(XMaterial.RED_WOOL, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.RED));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.BLACK_WOOL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.BLACK_WOOL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SHEEP") && ((Sheep) n).getColor() == DyeColor.BLACK));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.LEATHER), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+            MaterialCompat.stack(XMaterial.LEATHER, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "COW")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.FEATHER), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+            MaterialCompat.stack(XMaterial.FEATHER, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "CHICKEN")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.SPONGE), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+            MaterialCompat.stack(XMaterial.SPONGE, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "GUARDIAN")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-        new ItemStack(MaterialCompat.safe(XMaterial.SPIDER_EYE), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+        MaterialCompat.stack(XMaterial.SPIDER_EYE, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SPIDER")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
-            new ItemStack(MaterialCompat.safe(XMaterial.COAL), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
+            MaterialCompat.stack(XMaterial.COAL, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "WITHER_SKELETON")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
         new SlimefunItemStack(SlimefunItems.COMPRESSED_CARBON, this.getSpeed()).item(),
         (n) -> CompatUtils.isEntityType(n, "WITHER")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.SHEARS)),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.SHEARS),
           new SlimefunItemStack(SlimefunItems.BASIC_CIRCUIT_BOARD, this.getSpeed()).item(),
           (n) -> CompatUtils.isEntityType(n, "IRON_GOLEM")));
     }
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.PHANTOM_MEMBRANE), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.PHANTOM_MEMBRANE, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "PHANTOM")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.ROTTEN_FLESH), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.ROTTEN_FLESH, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "ZOMBIE")));
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-            new ItemStack(MaterialCompat.safe(XMaterial.BONE), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+            MaterialCompat.stack(XMaterial.BONE, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "SKELETON")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.GUNPOWDER), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.GUNPOWDER, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "CREEPER")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.SLIME_BALL), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.SLIME_BALL, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "SLIME")));
     }
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.STRING), this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "SPIDER")));
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.STRING, this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "SPIDER")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.WITHER_SKELETON_SKULL), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.WITHER_SKELETON_SKULL, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "WITHER_SKELETON")));
     }
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.ENDER_PEARL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "ENDERMAN")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_ROD), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.BLAZE_ROD, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "BLAZE")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.MAGMA_CREAM), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.MAGMA_CREAM, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "MAGMA_CUBE")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.NETHER_STAR), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.NETHER_STAR, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "WITHER")));
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.GHAST_TEAR), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.GHAST_TEAR, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "GHAST")));
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.TOTEM_OF_UNDYING), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.TOTEM_OF_UNDYING, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "RAVAGER")));
     }
     this.addProduce(
-        new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-            new ItemStack(MaterialCompat.safe(XMaterial.BEEF), this.getSpeed()),
+        new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+            MaterialCompat.stack(XMaterial.BEEF, this.getSpeed()),
             (n) -> CompatUtils.isEntityType(n, "COW")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.PORKCHOP), this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "PIG")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.CHICKEN), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.PORKCHOP, this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "PIG")));
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.CHICKEN, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "CHICKEN")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.MUTTON), this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "SHEEP")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.SNOWBALL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.MUTTON, this.getSpeed()), (n) -> CompatUtils.isEntityType(n, "SHEEP")));
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.SNOWBALL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "SNOWMAN")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.IRON_INGOT, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "IRON_GOLEM")));
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.NAUTILUS_SHELL), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.NAUTILUS_SHELL, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "DROWNED")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.PRISMARINE_SHARD), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.PRISMARINE_SHARD, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "GUARDIAN")));
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-          new ItemStack(MaterialCompat.safe(XMaterial.PRISMARINE_CRYSTALS), this.getSpeed()),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+          MaterialCompat.stack(XMaterial.PRISMARINE_CRYSTALS, this.getSpeed()),
           (n) -> CompatUtils.isEntityType(n, "ELDER_GUARDIAN")));
     }
-    this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD)),
-        new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), this.getSpeed()),
+    this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.IRON_SWORD),
+        MaterialCompat.stack(XMaterial.GLASS_BOTTLE, this.getSpeed()),
         (n) -> CompatUtils.isEntityType(n, "WITCH")));
     if (!customBc) {
-      this.addProduce(new MobCollectorMachineRecipe(new ItemStack(MaterialCompat.safe(XMaterial.GOLD_INGOT)),
+      this.addProduce(new MobCollectorMachineRecipe(MaterialCompat.stack(XMaterial.GOLD_INGOT),
               new SlimefunItemStack(SlimefunItems.STRANGE_NETHER_GOO, this.getSpeed()).item(),
               (n) -> CompatUtils.isEntityType(n, "PIGLIN")));
     }
@@ -411,7 +411,7 @@ public class MobCollector extends SimpleItemWithLargeContainerMachine {
 
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.IRON_SWORD));
+    return MaterialCompat.stack(XMaterial.IRON_SWORD);
   }
 
   public MachineRecipe getProcessing(Block b) {

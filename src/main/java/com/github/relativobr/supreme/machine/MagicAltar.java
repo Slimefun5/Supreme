@@ -40,39 +40,39 @@ public class MagicAltar extends GenericMachine {
       SupremeCetrus.CETRUS_LUMIUM.item(), SupremeComponents.CRYSTALLIZER_MACHINE.item()};
 	
 	public static final AbstractItemRecipe RECIPE_RUNE_AIR = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.FEATHER)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.FEATHER)),
-					new ItemStack(MaterialCompat.safe(XMaterial.GHAST_TEAR)), SlimefunItems.BLANK_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.GHAST_TEAR)),
-					new ItemStack(MaterialCompat.safe(XMaterial.FEATHER)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.FEATHER))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.FEATHER), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.FEATHER),
+					MaterialCompat.stack(XMaterial.GHAST_TEAR), SlimefunItems.BLANK_RUNE.item(), MaterialCompat.stack(XMaterial.GHAST_TEAR),
+					MaterialCompat.stack(XMaterial.FEATHER), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.FEATHER)},
 			new SlimefunItemStack(SlimefunItems.AIR_RUNE, 4).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_EARTH = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.DIRT)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.STONE)),
-					new ItemStack(MaterialCompat.safe(XMaterial.OBSIDIAN)), SlimefunItems.BLANK_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.OBSIDIAN)),
-					new ItemStack(MaterialCompat.safe(XMaterial.STONE)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.DIRT))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.DIRT), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.STONE),
+					MaterialCompat.stack(XMaterial.OBSIDIAN), SlimefunItems.BLANK_RUNE.item(), MaterialCompat.stack(XMaterial.OBSIDIAN),
+					MaterialCompat.stack(XMaterial.STONE), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.DIRT)},
 			new SlimefunItemStack(SlimefunItems.EARTH_RUNE, 4).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_FIRE = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.FIRE_CHARGE)), SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.FIRE_CHARGE)),
-					new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)), SlimefunItems.EARTH_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.FLINT_AND_STEEL)),
-					new ItemStack(MaterialCompat.safe(XMaterial.FIRE_CHARGE)), SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.FIRE_CHARGE))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.FIRE_CHARGE), SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.FIRE_CHARGE),
+					MaterialCompat.stack(XMaterial.BLAZE_POWDER), SlimefunItems.EARTH_RUNE.item(), MaterialCompat.stack(XMaterial.FLINT_AND_STEEL),
+					MaterialCompat.stack(XMaterial.FIRE_CHARGE), SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.FIRE_CHARGE)},
 			new SlimefunItemStack(SlimefunItems.FIRE_RUNE, 4).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_WATER = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.SALMON)), SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.WATER_BUCKET)),
-					new ItemStack(MaterialCompat.safe(XMaterial.SAND)), SlimefunItems.BLANK_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.SAND)),
-					new ItemStack(MaterialCompat.safe(XMaterial.WATER_BUCKET)), SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.COD))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.SALMON), SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.WATER_BUCKET),
+					MaterialCompat.stack(XMaterial.SAND), SlimefunItems.BLANK_RUNE.item(), MaterialCompat.stack(XMaterial.SAND),
+					MaterialCompat.stack(XMaterial.WATER_BUCKET), SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.COD)},
 			new SlimefunItemStack(SlimefunItems.WATER_RUNE, 4).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_ENDER = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL)), SlimefunItems.ENDER_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL)),
-					new ItemStack(MaterialCompat.safe(XMaterial.ENDER_EYE)), SlimefunItems.BLANK_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.ENDER_EYE)),
-					new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL)), SlimefunItems.ENDER_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.ENDER_PEARL), SlimefunItems.ENDER_LUMP_3.item(), MaterialCompat.stack(XMaterial.ENDER_PEARL),
+					MaterialCompat.stack(XMaterial.ENDER_EYE), SlimefunItems.BLANK_RUNE.item(), MaterialCompat.stack(XMaterial.ENDER_EYE),
+					MaterialCompat.stack(XMaterial.ENDER_PEARL), SlimefunItems.ENDER_LUMP_3.item(), MaterialCompat.stack(XMaterial.ENDER_PEARL)},
 			new SlimefunItemStack(SlimefunItems.ENDER_RUNE, 6).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_LIGHTNING = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), SlimefunItems.MAGIC_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)),
-					SlimefunItems.AIR_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.PHANTOM_MEMBRANE)), SlimefunItems.WATER_RUNE.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)), SlimefunItems.MAGIC_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.IRON_INGOT), SlimefunItems.MAGIC_LUMP_3.item(), MaterialCompat.stack(XMaterial.IRON_INGOT),
+					SlimefunItems.AIR_RUNE.item(), MaterialCompat.stack(XMaterial.PHANTOM_MEMBRANE), SlimefunItems.WATER_RUNE.item(),
+					MaterialCompat.stack(XMaterial.IRON_INGOT), SlimefunItems.MAGIC_LUMP_3.item(), MaterialCompat.stack(XMaterial.IRON_INGOT)},
 			new SlimefunItemStack(SlimefunItems.LIGHTNING_RUNE, 4).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_RAINBOW = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.RED_DYE)), SlimefunItems.MAGIC_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.CYAN_DYE)),
-					new ItemStack(MaterialCompat.safe(XMaterial.WHITE_WOOL)), SlimefunItems.ENDER_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.WHITE_WOOL)),
-					new ItemStack(MaterialCompat.safe(XMaterial.YELLOW_DYE)), SlimefunItems.ENDER_LUMP_3.item(), new ItemStack(MaterialCompat.safe(XMaterial.MAGENTA_DYE))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.RED_DYE), SlimefunItems.MAGIC_LUMP_3.item(), MaterialCompat.stack(XMaterial.CYAN_DYE),
+					MaterialCompat.stack(XMaterial.WHITE_WOOL), SlimefunItems.ENDER_RUNE.item(), MaterialCompat.stack(XMaterial.WHITE_WOOL),
+					MaterialCompat.stack(XMaterial.YELLOW_DYE), SlimefunItems.ENDER_LUMP_3.item(), MaterialCompat.stack(XMaterial.MAGENTA_DYE)},
 			new SlimefunItemStack(SlimefunItems.RAINBOW_RUNE, 1).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_SOULBOUND = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.ESSENCE_OF_AFTERLIFE.item(), SlimefunItems.MAGIC_LUMP_3.item(),
@@ -85,14 +85,14 @@ public class MagicAltar extends GenericMachine {
 					SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.MAGICAL_GLASS.item(), SlimefunItems.MAGIC_LUMP_3.item()},
 			new SlimefunItemStack(SlimefunItems.ENCHANTMENT_RUNE, 1).item());
 	public static final AbstractItemRecipe RECIPE_RUNE_VILLAGERS = new AbstractItemRecipe(
-			new ItemStack[]{SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.MAGICAL_GLASS.item(), new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN)),
+			new ItemStack[]{SlimefunItems.MAGIC_LUMP_3.item(), SlimefunItems.MAGICAL_GLASS.item(), MaterialCompat.stack(XMaterial.CRYING_OBSIDIAN),
 					SlimefunItems.STRANGE_NETHER_GOO.item(), SlimefunItems.FIRE_RUNE.item(), SlimefunItems.STRANGE_NETHER_GOO.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN)), SlimefunItems.MAGICAL_GLASS.item(), SlimefunItems.MAGIC_LUMP_3.item()},
+					MaterialCompat.stack(XMaterial.CRYING_OBSIDIAN), SlimefunItems.MAGICAL_GLASS.item(), SlimefunItems.MAGIC_LUMP_3.item()},
 			new SlimefunItemStack(SlimefunItems.VILLAGER_RUNE, 3).item());
 	public static final AbstractItemRecipe RECIPE_BLANK_RUNE = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.STONE)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.STONE)),
-					SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.OBSIDIAN)), SlimefunItems.MAGIC_LUMP_1.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.STONE)), SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.STONE))},
+			new ItemStack[]{MaterialCompat.stack(XMaterial.STONE), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.STONE),
+					SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.OBSIDIAN), SlimefunItems.MAGIC_LUMP_1.item(),
+					MaterialCompat.stack(XMaterial.STONE), SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.STONE)},
 			new SlimefunItemStack(SlimefunItems.BLANK_RUNE, 1).item());
 	public static final AbstractItemRecipe RECIPE_ESSENCE_OF_AFTERLIFE = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.ENDER_LUMP_3.item(), SlimefunItems.AIR_RUNE.item(), SlimefunItems.ENDER_LUMP_3.item(),
@@ -100,43 +100,43 @@ public class MagicAltar extends GenericMachine {
 					SlimefunItems.ENDER_LUMP_3.item(), SlimefunItems.WATER_RUNE.item(), SlimefunItems.ENDER_LUMP_3.item()},
 			new SlimefunItemStack(SlimefunItems.ESSENCE_OF_AFTERLIFE, 1).item());
 	public static final AbstractItemRecipe RECIPE_LAVA_CRYSTAL = new AbstractItemRecipe(
-			new ItemStack[]{SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)), SlimefunItems.MAGIC_LUMP_1.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)), SlimefunItems.FIRE_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)),
-					SlimefunItems.MAGIC_LUMP_1.item(), new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_POWDER)), SlimefunItems.MAGIC_LUMP_1.item()},
+			new ItemStack[]{SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.BLAZE_POWDER), SlimefunItems.MAGIC_LUMP_1.item(),
+					MaterialCompat.stack(XMaterial.BLAZE_POWDER), SlimefunItems.FIRE_RUNE.item(), MaterialCompat.stack(XMaterial.BLAZE_POWDER),
+					SlimefunItems.MAGIC_LUMP_1.item(), MaterialCompat.stack(XMaterial.BLAZE_POWDER), SlimefunItems.MAGIC_LUMP_1.item()},
 			new SlimefunItemStack(SlimefunItems.LAVA_CRYSTAL, 1).item());
 	public static final AbstractItemRecipe RECIPE_MAGICAL_GLASS = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.MAGIC_LUMP_2.item(), SlimefunItems.GOLD_DUST.item(), SlimefunItems.MAGIC_LUMP_2.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.EXPERIENCE_BOTTLE)), new ItemStack(MaterialCompat.safe(XMaterial.GLASS_PANE)), new ItemStack(MaterialCompat.safe(XMaterial.EXPERIENCE_BOTTLE)),
-					SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.EXPERIENCE_BOTTLE)), SlimefunItems.MAGIC_LUMP_2.item()},
+					MaterialCompat.stack(XMaterial.EXPERIENCE_BOTTLE), MaterialCompat.stack(XMaterial.GLASS_PANE), MaterialCompat.stack(XMaterial.EXPERIENCE_BOTTLE),
+					SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.EXPERIENCE_BOTTLE), SlimefunItems.MAGIC_LUMP_2.item()},
 			new SlimefunItemStack(SlimefunItems.MAGICAL_GLASS, 1).item());
 	public static final AbstractItemRecipe RECIPE_COMMON_TALISMAN = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.MAGIC_LUMP_2.item(), SlimefunItems.GOLD_8K.item(), SlimefunItems.MAGIC_LUMP_2.item(),
-					null, new ItemStack(MaterialCompat.safe(XMaterial.EMERALD)), null,
+					null, MaterialCompat.stack(XMaterial.EMERALD), null,
 					SlimefunItems.MAGIC_LUMP_2.item(), SlimefunItems.GOLD_8K.item(), SlimefunItems.MAGIC_LUMP_2.item()},
 			new SlimefunItemStack(SlimefunItems.COMMON_TALISMAN, 1).item());
 	public static final AbstractItemRecipe RECIPE_MAGICAL_BOOK_COVER = new AbstractItemRecipe(
 			new ItemStack[]{null, SlimefunItems.MAGIC_LUMP_2.item(), null,
-					SlimefunItems.MAGIC_LUMP_2.item(), new ItemStack(MaterialCompat.safe(XMaterial.BOOK)), SlimefunItems.MAGIC_LUMP_2.item(),
+					SlimefunItems.MAGIC_LUMP_2.item(), MaterialCompat.stack(XMaterial.BOOK), SlimefunItems.MAGIC_LUMP_2.item(),
 					null, SlimefunItems.MAGIC_LUMP_2.item(), null},
 			new SlimefunItemStack(SlimefunItems.MAGICAL_BOOK_COVER, 1).item());
 	public static final AbstractItemRecipe RECIPE_POWER_CRYSTAL = new AbstractItemRecipe(
-			new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE)), SlimefunItems.SYNTHETIC_SAPPHIRE.item(), new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE)),
+			new ItemStack[]{MaterialCompat.stack(XMaterial.REDSTONE), SlimefunItems.SYNTHETIC_SAPPHIRE.item(), MaterialCompat.stack(XMaterial.REDSTONE),
 					SlimefunItems.SYNTHETIC_SAPPHIRE.item(), SlimefunItems.SYNTHETIC_DIAMOND.item(), SlimefunItems.SYNTHETIC_SAPPHIRE.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE)), SlimefunItems.SYNTHETIC_SAPPHIRE.item(), new ItemStack(MaterialCompat.safe(XMaterial.REDSTONE))},
+					MaterialCompat.stack(XMaterial.REDSTONE), SlimefunItems.SYNTHETIC_SAPPHIRE.item(), MaterialCompat.stack(XMaterial.REDSTONE)},
 			new SlimefunItemStack(SlimefunItems.POWER_CRYSTAL, 1).item());
 	public static final AbstractItemRecipe RECIPE_ELYTRA_SCALE = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.ENDER_LUMP_3.item(), SlimefunItems.AIR_RUNE.item(), SlimefunItems.ENDER_LUMP_3.item(),
-					new ItemStack(MaterialCompat.safe(XMaterial.PHANTOM_MEMBRANE)), new ItemStack(MaterialCompat.safe(XMaterial.FEATHER)), new ItemStack(MaterialCompat.safe(XMaterial.PHANTOM_MEMBRANE)),
+					MaterialCompat.stack(XMaterial.PHANTOM_MEMBRANE), MaterialCompat.stack(XMaterial.FEATHER), MaterialCompat.stack(XMaterial.PHANTOM_MEMBRANE),
 					SlimefunItems.ENDER_LUMP_3.item(), SlimefunItems.AIR_RUNE.item(), SlimefunItems.ENDER_LUMP_3.item()},
 			new SlimefunItemStack(SlimefunItems.ELYTRA_SCALE, 1).item());
 	public static final AbstractItemRecipe RECIPE_ELITROS = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.ELYTRA_SCALE.item(), SlimefunItems.AIR_RUNE.item(), SlimefunItems.ELYTRA_SCALE.item(),
-					SlimefunItems.AIR_RUNE.item(), new ItemStack(MaterialCompat.safe(XMaterial.LEATHER_CHESTPLATE)), SlimefunItems.AIR_RUNE.item(),
+					SlimefunItems.AIR_RUNE.item(), MaterialCompat.stack(XMaterial.LEATHER_CHESTPLATE), SlimefunItems.AIR_RUNE.item(),
 					SlimefunItems.ELYTRA_SCALE.item(), SlimefunItems.AIR_RUNE.item(), SlimefunItems.ELYTRA_SCALE.item()},
-			new ItemStack(MaterialCompat.safe(XMaterial.ELYTRA), 1));
+			MaterialCompat.stack(XMaterial.ELYTRA, 1));
 	public static final AbstractItemRecipe RECIPE_INFUSED_ELYTRA = new AbstractItemRecipe(
 			new ItemStack[]{SlimefunItems.FLASK_OF_KNOWLEDGE.item(), SlimefunItems.ELYTRA_SCALE.item(), SlimefunItems.FLASK_OF_KNOWLEDGE.item(),
-					SlimefunItems.FLASK_OF_KNOWLEDGE.item(), new ItemStack(MaterialCompat.safe(XMaterial.ELYTRA)), SlimefunItems.FLASK_OF_KNOWLEDGE.item(),
+					SlimefunItems.FLASK_OF_KNOWLEDGE.item(), MaterialCompat.stack(XMaterial.ELYTRA), SlimefunItems.FLASK_OF_KNOWLEDGE.item(),
 					SlimefunItems.FLASK_OF_KNOWLEDGE.item(), SlimefunItems.ELYTRA_SCALE.item(), SlimefunItems.FLASK_OF_KNOWLEDGE.item()},
 			new SlimefunItemStack(SlimefunItems.INFUSED_ELYTRA, 1).item());
 	

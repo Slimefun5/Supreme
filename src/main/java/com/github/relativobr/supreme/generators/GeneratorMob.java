@@ -85,7 +85,7 @@ public class GeneratorMob extends AbstractEnergyProvider {
   @Nonnull
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.OBSERVER));
+    return MaterialCompat.stack(XMaterial.OBSERVER);
   }
 
   @Override

@@ -15,15 +15,15 @@ public final class WeaponsBasic {
   public static final SlimefunItemStack ADAMANTIUM_SWORD = new SupremeItemStack("SUPREME_ADAMANTIUM_SWORD",
       MaterialCompat.safe(XMaterial.DIAMOND_SWORD));
   public static final ItemStack[] RECIPE_ADAMANTIUM_SWORD = {null, SupremeComponents.ADAMANTIUM_PLATE.item(), null, null,
-      SupremeComponents.ADAMANTIUM_PLATE.item(), null, null, new ItemStack(MaterialCompat.safe(XMaterial.STICK)), null};
+      SupremeComponents.ADAMANTIUM_PLATE.item(), null, null, MaterialCompat.stack(XMaterial.STICK), null};
 
   public static final SlimefunItemStack AURUM_SWORD = new SupremeItemStack("SUPREME_AURUM_SWORD",
       MaterialCompat.safe(XMaterial.DIAMOND_SWORD));
   public static final ItemStack[] RECIPE_AURUM_SWORD = {null, SupremeComponents.AURUM_PLATE.item(), null, null,
-      SupremeComponents.AURUM_PLATE.item(), null, null, new ItemStack(MaterialCompat.safe(XMaterial.STICK)), null};
+      SupremeComponents.AURUM_PLATE.item(), null, null, MaterialCompat.stack(XMaterial.STICK), null};
 
   public static final SlimefunItemStack TITANIUM_SWORD = new SupremeItemStack("SUPREME_TITANIUM_SWORD",
       MaterialCompat.safe(XMaterial.DIAMOND_SWORD));
   public static final ItemStack[] RECIPE_TITANIUM_SWORD = {null, SupremeComponents.TITANIUM_PLATE.item(), null, null,
-      SupremeComponents.TITANIUM_PLATE.item(), null, null, new ItemStack(MaterialCompat.safe(XMaterial.STICK)), null};
+      SupremeComponents.TITANIUM_PLATE.item(), null, null, MaterialCompat.stack(XMaterial.STICK), null};
 }

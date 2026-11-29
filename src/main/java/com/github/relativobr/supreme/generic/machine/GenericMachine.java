@@ -227,7 +227,7 @@ public class GenericMachine extends AContainer implements NotHopperable, RecipeD
 
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.PISTON));
+    return MaterialCompat.stack(XMaterial.PISTON);
   }
 
   @Override
@@ -509,10 +509,10 @@ public class GenericMachine extends AContainer implements NotHopperable, RecipeD
   }
 
   private ItemStack getDisplayOrInfo(ItemStack itemStack, String name) {
-    return CustomItemStack.create(itemStack != null ? itemStack : new ItemStack(MaterialCompat.safe(XMaterial.BLACK_STAINED_GLASS_PANE)), name);
+    return CustomItemStack.create(itemStack != null ? itemStack : MaterialCompat.stack(XMaterial.BLACK_STAINED_GLASS_PANE), name);
   }
 
   private ItemStack getDisplayOrWarn(ItemStack itemStack, String name) {
-    return CustomItemStack.create(itemStack != null ? itemStack : new ItemStack(MaterialCompat.safe(XMaterial.RED_STAINED_GLASS_PANE)), name);
+    return CustomItemStack.create(itemStack != null ? itemStack : MaterialCompat.stack(XMaterial.RED_STAINED_GLASS_PANE), name);
   }
 }

@@ -27,7 +27,7 @@ public class ElectricMagicalFabricator extends GenericMachine {
   public static final SlimefunItemStack ELECTRIC_MAGICAL_MACHINE = new SupremeItemStack("SUPREME_ELECTRIC_MAGICAL_I", MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN));
 
   public static final ItemStack[] RECIPE_ELECTRIC_MAGICAL_MACHINE = new ItemStack[]{
-      SupremeCoreAlloy.RESOURCE_CORE_NETHERITE.item(), new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN)),
+      SupremeCoreAlloy.RESOURCE_CORE_NETHERITE.item(), MaterialCompat.stack(XMaterial.CRYING_OBSIDIAN),
       SupremeCoreAlloy.RESOURCE_CORE_NETHERITE.item(), SupremeComponents.INDUCTOR_MACHINE.item(), SupremeComponents.SYNTHETIC_RUBY.item(),
       SupremeComponents.INDUCTOR_MACHINE.item(), SlimefunItems.ELECTRIC_MOTOR.item(), SlimefunItems.CARBONADO_EDGED_CAPACITOR.item(),
       SlimefunItems.ELECTRIC_MOTOR.item()};

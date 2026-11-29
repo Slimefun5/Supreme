@@ -2,6 +2,7 @@ package com.github.relativobr.supreme.util;
 
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import org.bukkit.Material;
+import org.bukkit.inventory.ItemStack;
 
 import javax.annotation.Nonnull;
 import java.util.EnumMap;
@@ -30,6 +31,24 @@ public final class MaterialCompat {
             resolved = substitute(material);
         }
         return resolved != null ? resolved : Material.STONE;
+    }
+
+    /**
+     * A stack of {@code material} as core builds it: with its legacy data value below 1.13, and as core's stand-in
+     * when the running version lacks it.
+     *
+     * @implNote Every recipe ingredient and result goes through here rather than {@link #safe(XMaterial)}: core does
+     *           not register a recipe holding a stand-in, while a stack of a substitute here would pass for the real
+     *           item (1.8 netherite as diamond, granite as plain stone).
+     */
+    @Nonnull
+    public static ItemStack stack(@Nonnull XMaterial material) {
+        return io.github.thebusybiscuit.slimefun5.utils.compatibility.MaterialCompat.stack(material);
+    }
+
+    @Nonnull
+    public static ItemStack stack(@Nonnull XMaterial material, int amount) {
+        return io.github.thebusybiscuit.slimefun5.utils.compatibility.MaterialCompat.stack(material, amount);
     }
 
     private static final Map<XMaterial, XMaterial> LEGACY_SUBSTITUTES = buildLegacySubstitutes();

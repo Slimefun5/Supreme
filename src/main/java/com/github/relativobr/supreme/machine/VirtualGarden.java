@@ -42,7 +42,7 @@ public class VirtualGarden extends SimpleItemWithLargeContainerMachine {
 
   public static final SlimefunItemStack VIRTUAL_GARDEN_MACHINE = new SupremeItemStack("SUPREME_VIRTUAL_GARDEN_I", MaterialCompat.safe(XMaterial.STRIPPED_WARPED_HYPHAE));
   public static final ItemStack[] RECIPE_VIRTUAL_GARDEN_MACHINE = new ItemStack[]{SupremeComponents.SYNTHETIC_RUBY.item(),
-      new ItemStack(MaterialCompat.safe(XMaterial.STRIPPED_WARPED_HYPHAE)), SupremeComponents.SYNTHETIC_RUBY.item(),
+      MaterialCompat.stack(XMaterial.STRIPPED_WARPED_HYPHAE), SupremeComponents.SYNTHETIC_RUBY.item(),
       SupremeComponents.RUSTLESS_MACHINE.item(), SupremeComponents.PETRIFIER_MACHINE.item(), SupremeComponents.RUSTLESS_MACHINE.item(),
       SupremeComponents.ADAMANTIUM_PLATE.item(), SlimefunItems.PROGRAMMABLE_ANDROID_2_FARMER.item(),
       SupremeComponents.ADAMANTIUM_PLATE.item()};
@@ -197,7 +197,7 @@ public class VirtualGarden extends SimpleItemWithLargeContainerMachine {
 
   @Override
   public ItemStack getProgressBar() {
-    return new ItemStack(MaterialCompat.safe(XMaterial.IRON_HOE));
+    return MaterialCompat.stack(XMaterial.IRON_HOE);
   }
 
   public MachineRecipe getProcessing(Block b) {

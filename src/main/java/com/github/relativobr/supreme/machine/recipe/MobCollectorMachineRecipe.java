@@ -36,29 +36,29 @@ public class MobCollectorMachineRecipe extends MachineRecipe implements Predicat
 
     List<ItemStack> displayRecipes = new ArrayList();
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), null, "&fRequires &bBee &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.HONEY_BOTTLE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.HONEY_BOTTLE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), null, "&fRequires &bSquid &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.INK_SAC)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.INK_SAC));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), null, "&fRequires &bGlowSquid &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.GLOW_INK_SAC)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.GLOW_INK_SAC));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), null, "&fRequires &bWither &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.EXPERIENCE_BOTTLE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.EXPERIENCE_BOTTLE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GLASS_BOTTLE), null, "&fRequires &bEnderDragon &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.DRAGON_BREATH)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.DRAGON_BREATH));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bBee &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.HONEYCOMB)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.HONEYCOMB));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bSheep &fnearby (with color)"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.WHITE_WOOL)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.WHITE_WOOL));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bCow &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.LEATHER)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.LEATHER));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bChicken &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.FEATHER)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.FEATHER));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bGuardian &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.SPONGE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.SPONGE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bSpider &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.SPIDER_EYE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.SPIDER_EYE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bWither Skeleton &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.COAL)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.COAL));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.SHEARS), null, "&fRequires &bWither &fnearby"));
     displayRecipes.add(SlimefunItems.COMPRESSED_CARBON.item());
     if (!supremeOptions.isCustomBc()) {
@@ -66,59 +66,59 @@ public class MobCollectorMachineRecipe extends MachineRecipe implements Predicat
       displayRecipes.add(SlimefunItems.BASIC_CIRCUIT_BOARD.item());
     }
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bPhantom &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.PHANTOM_MEMBRANE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.PHANTOM_MEMBRANE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bZombie &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.ROTTEN_FLESH)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.ROTTEN_FLESH));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bSkeleton &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.BONE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.BONE));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bCreeper &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.GUNPOWDER)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.GUNPOWDER));
     if (!supremeOptions.isCustomBc()) {
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bSlime &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.SLIME_BALL)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.SLIME_BALL));
     }
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bSpider &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.STRING)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.STRING));
     if (!supremeOptions.isCustomBc()) {
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bWither Skeleton &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.WITHER_SKELETON_SKULL)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.WITHER_SKELETON_SKULL));
     }
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bEnderman &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.ENDER_PEARL)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.ENDER_PEARL));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bBlaze &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.BLAZE_ROD)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.BLAZE_ROD));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bMagmaCube &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.MAGMA_CREAM)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.MAGMA_CREAM));
     if (!supremeOptions.isCustomBc()) {
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bWither &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.NETHER_STAR)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.NETHER_STAR));
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bGhast &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.GHAST_TEAR)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.GHAST_TEAR));
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bRavager &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.TOTEM_OF_UNDYING)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.TOTEM_OF_UNDYING));
     }
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bCow &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.BEEF)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.BEEF));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bPig &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.PORKCHOP)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.PORKCHOP));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bChicken &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.CHICKEN)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.CHICKEN));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bSheep &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.MUTTON)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.MUTTON));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bSnowman &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.SNOWBALL)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.SNOWBALL));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bIronGolem &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.IRON_INGOT)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.IRON_INGOT));
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bDrowned &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.NAUTILUS_SHELL)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.NAUTILUS_SHELL));
     if (!supremeOptions.isCustomBc()) {
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bGuardian &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.PRISMARINE_SHARD)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.PRISMARINE_SHARD));
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bElderGuardian &fnearby"));
-      displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.PRISMARINE_CRYSTALS)));
+      displayRecipes.add(MaterialCompat.stack(XMaterial.PRISMARINE_CRYSTALS));
     }
     displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SWORD), null, "&fRequires &bWitch &fnearby"));
-    displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.GLASS_BOTTLE)));
+    displayRecipes.add(MaterialCompat.stack(XMaterial.GLASS_BOTTLE));
     if (!supremeOptions.isCustomBc()) {
       displayRecipes.add(CustomItemStack.create(MaterialCompat.safe(XMaterial.GOLD_INGOT), null, "&fRequires &bPiglin &fnearby"));
       displayRecipes.add(SlimefunItems.STRANGE_NETHER_GOO.item());
