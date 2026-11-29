@@ -35,10 +35,10 @@ public class MultiBlockCoreFabricator extends MultiBlockMachine implements NotPl
   @ParametersAreNonnullByDefault
   public MultiBlockCoreFabricator() {
     super(ItemGroups.MACHINES_CATEGORY, CORE_FABRICATOR,
-        new ItemStack[]{MaterialCompat.stack(XMaterial.SHROOMLIGHT), MaterialCompat.stack(XMaterial.ORANGE_STAINED_GLASS),
-            MaterialCompat.stack(XMaterial.SHROOMLIGHT), MaterialCompat.stack(XMaterial.IRON_BARS),
-            MaterialCompat.stack(XMaterial.IRON_TRAPDOOR), MaterialCompat.stack(XMaterial.IRON_BARS),
-            MaterialCompat.stack(XMaterial.GOLD_BLOCK), MaterialCompat.stack(XMaterial.DISPENSER), MaterialCompat.stack(XMaterial.GOLD_BLOCK)},
+        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.SHROOMLIGHT)), new ItemStack(MaterialCompat.safe(XMaterial.ORANGE_STAINED_GLASS)),
+            new ItemStack(MaterialCompat.safe(XMaterial.SHROOMLIGHT)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_BARS)),
+            new ItemStack(MaterialCompat.safe(XMaterial.IRON_TRAPDOOR)), new ItemStack(MaterialCompat.safe(XMaterial.IRON_BARS)),
+            new ItemStack(MaterialCompat.safe(XMaterial.GOLD_BLOCK)), new ItemStack(MaterialCompat.safe(XMaterial.DISPENSER)), new ItemStack(MaterialCompat.safe(XMaterial.GOLD_BLOCK))},
         new ItemStack[0], BlockFace.SELF);
     setGuideType("machines");
   }

@@ -34,12 +34,12 @@ public final class MaterialCompat {
     }
 
     /**
-     * A stack of {@code material} as core builds it: with its legacy data value below 1.13, and as core's stand-in
-     * when the running version lacks it.
+     * A stack of {@code material} as core's {@code MaterialCompat.stack} builds it: with its legacy data value below
+     * 1.13, and core's own substitute when the running version lacks it.
      *
-     * @implNote Every recipe ingredient and result goes through here rather than {@link #safe(XMaterial)}: core does
-     *           not register a recipe holding a stand-in, while a stack of a substitute here would pass for the real
-     *           item (1.8 netherite as diamond, granite as plain stone).
+     * @implNote Only recipe ingredients and results go through here, so core alone decides how a recipe holding an
+     *           item this version lacks is handled. A multiblock structure keeps {@link #safe(XMaterial)}: it is
+     *           built from placed blocks, and core's substitute may be no block at all.
      */
     @Nonnull
     public static ItemStack stack(@Nonnull XMaterial material) {

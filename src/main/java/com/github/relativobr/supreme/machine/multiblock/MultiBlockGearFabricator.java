@@ -38,11 +38,11 @@ public class MultiBlockGearFabricator extends MultiBlockMachine implements NotPl
   @ParametersAreNonnullByDefault
   public MultiBlockGearFabricator() {
     super(ItemGroups.MACHINES_CATEGORY, GEAR_FABRICATOR,
-        new ItemStack[]{MaterialCompat.stack(XMaterial.ENCHANTING_TABLE), MaterialCompat.stack(XMaterial.DISPENSER),
-            MaterialCompat.stack(XMaterial.SMITHING_TABLE), MaterialCompat.stack(XMaterial.BLUE_STAINED_GLASS_PANE),
-            MaterialCompat.stack(XMaterial.ANVIL), MaterialCompat.stack(XMaterial.RED_STAINED_GLASS_PANE),
-            MaterialCompat.stack(XMaterial.BLUE_STAINED_GLASS_PANE), MaterialCompat.stack(XMaterial.BLAST_FURNACE),
-            MaterialCompat.stack(XMaterial.RED_STAINED_GLASS_PANE)}, new ItemStack[0], BlockFace.SELF);
+        new ItemStack[]{new ItemStack(MaterialCompat.safe(XMaterial.ENCHANTING_TABLE)), new ItemStack(MaterialCompat.safe(XMaterial.DISPENSER)),
+            new ItemStack(MaterialCompat.safe(XMaterial.SMITHING_TABLE)), new ItemStack(MaterialCompat.safe(XMaterial.BLUE_STAINED_GLASS_PANE)),
+            new ItemStack(MaterialCompat.safe(XMaterial.ANVIL)), new ItemStack(MaterialCompat.safe(XMaterial.RED_STAINED_GLASS_PANE)),
+            new ItemStack(MaterialCompat.safe(XMaterial.BLUE_STAINED_GLASS_PANE)), new ItemStack(MaterialCompat.safe(XMaterial.BLAST_FURNACE)),
+            new ItemStack(MaterialCompat.safe(XMaterial.RED_STAINED_GLASS_PANE))}, new ItemStack[0], BlockFace.SELF);
     setGuideType("machines");
   }
 
