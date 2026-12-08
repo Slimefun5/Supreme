@@ -6,6 +6,7 @@ import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import com.github.relativobr.supreme.Supreme;
 import com.github.relativobr.supreme.util.ItemGroups;
 import com.github.relativobr.supreme.util.SupremeItemStack;
+import io.github.thebusybiscuit.slimefun5.api.events.MultiBlockCraftEvent;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
@@ -68,8 +69,16 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
         SlimefunItem outputItem = SlimefunItem.getByItem(output);
 
         if (outputItem == null || outputItem.canUse(p, true)) {
+          MultiBlockCraftEvent event = new MultiBlockCraftEvent(p, this, input, output.clone());
 
-          Inventory outputInv = findOutputInventory(output, dispenser, inv);
+          Bukkit.getPluginManager().callEvent(event);
+          if (event.isCancelled()) {
+            return;
+          }
+
+          ItemStack crafted = event.getOutput();
+
+          Inventory outputInv = findOutputInventory(crafted, dispenser, inv);
           boolean canFit = false;
           for (int i = 0; i < inv.getContents().length; i++) {
             if (inv.getContents()[i] != null
@@ -98,9 +107,9 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
           }
 
           if (outputInv != null) {
-            outputInv.addItem(output);
+            outputInv.addItem(crafted);
           } else {
-            inv.addItem(output);
+            inv.addItem(crafted);
           }
         }
 

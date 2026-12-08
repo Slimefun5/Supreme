@@ -6,6 +6,7 @@ import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import com.github.relativobr.supreme.Supreme;
 import com.github.relativobr.supreme.util.ItemGroups;
 import com.github.relativobr.supreme.util.SupremeItemStack;
+import io.github.thebusybiscuit.slimefun5.api.events.MultiBlockCraftEvent;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
@@ -76,6 +77,14 @@ public class MultiBlockGearFabricator extends MultiBlockMachine implements NotPl
         SlimefunItem outputItem = SlimefunItem.getByItem(output);
 
         if (outputItem == null || outputItem.canUse(p, true)) {
+          MultiBlockCraftEvent event = new MultiBlockCraftEvent(p, this, input, output.clone());
+
+          Bukkit.getPluginManager().callEvent(event);
+          if (event.isCancelled()) {
+            return;
+          }
+
+          ItemStack crafted = event.getOutput();
 
           if (furnaceInventory.getResult() != null) {
             Slimefun.getLocalization().sendMessage(p, "machines.full-inventory", true);
@@ -97,7 +106,7 @@ public class MultiBlockGearFabricator extends MultiBlockMachine implements NotPl
           }
 
           if (furnaceInventory.getResult() == null) {
-            furnaceInventory.setResult(output);
+            furnaceInventory.setResult(crafted);
           }
         }
 
