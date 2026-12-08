@@ -78,16 +78,9 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
 
           ItemStack crafted = event.getOutput();
 
-          Inventory outputInv = findOutputInventory(crafted, dispenser, inv);
-          boolean canFit = false;
-          for (int i = 0; i < inv.getContents().length; i++) {
-            if (inv.getContents()[i] != null
-                || inv.getContents()[i].getAmount() == inv.getContents()[i].getMaxStackSize() || outputInv != null) {
-              canFit = true;
-            }
-          }
+          Inventory outputInv = findOutputInventory(crafted, dispenser, inv, contentsAfterCrafting(inv, input));
 
-          if (!canFit) {
+          if (outputInv == null) {
             Slimefun.getLocalization().sendMessage(p, "machines.full-inventory", true);
             return;
           }
@@ -106,11 +99,7 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
                 () -> CompatUtils.playSound(dispenser.getLocation(), "BLOCK_METAL_PLACE", 7F, 1F), i * 5L);
           }
 
-          if (outputInv != null) {
-            outputInv.addItem(crafted);
-          } else {
-            inv.addItem(crafted);
-          }
+          outputInv.addItem(crafted);
         }
 
         return;
@@ -118,5 +107,22 @@ public class MultiBlockMagicalFabricator extends MultiBlockMachine implements No
     }
 
     Slimefun.getLocalization().sendMessage(p, "machines.pattern-not-found", true);
+  }
+
+  /**
+   * The dispenser as it will hold once the recipe's inputs are taken, so the output may use the space they free.
+   */
+  private static Inventory contentsAfterCrafting(Inventory inv, ItemStack[] input) {
+    Inventory after = Bukkit.createInventory(null, inv.getSize());
+    for (int i = 0; i < inv.getSize(); i++) {
+      ItemStack item = inv.getItem(i);
+      int remaining = item == null ? 0 : item.getAmount() - (input[i] == null ? 0 : input[i].getAmount());
+      if (remaining > 0) {
+        ItemStack left = item.clone();
+        left.setAmount(remaining);
+        after.setItem(i, left);
+      }
+    }
+    return after;
   }
 }
