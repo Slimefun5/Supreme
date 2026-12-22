@@ -161,8 +161,15 @@ public class TechRobotic extends SimpleItemContainerMachine implements Radioacti
     final ItemStack itemProcess = processing.get(b);
     if (itemProcess == null) {
 
-      final ItemStack itemOutput = validRecipeItem(inv);
-      if (itemOutput != null) {
+      final AbstractItemRecipe recipe = validRecipe(inv);
+      final ItemStack itemOutput = recipe == null ? null : recipe.getFirstItemOutput();
+      if (recipe != null && !inv.fits(itemOutput, this.getOutputSlots())) {
+
+        invalidProgressBar(inv, "&cOutput is full");
+
+      } else if (recipe != null) {
+
+        inv.consumeItem(getInputSlots()[0], getAmountUpgrade());
 
         invalidProgressBar(inv, itemOutput.getType(), " ");
 
@@ -225,15 +232,13 @@ public class TechRobotic extends SimpleItemContainerMachine implements Radioacti
     }
   }
 
-  private ItemStack validRecipeItem(BlockMenu inv) {
+  private AbstractItemRecipe validRecipe(BlockMenu inv) {
 
     for (AbstractItemRecipe produce : this.recipes) {
       ItemStack itemStack = produce.getFirstItemInput();
       itemStack.setAmount(getAmountUpgrade());
-      if (SlimefunUtils.isItemSimilar(inv.getItemInSlot(getInputSlots()[0]), itemStack, false, true)
-          && inv.fits(produce.getFirstItemOutput(), this.getOutputSlots())) {
-        inv.consumeItem(getInputSlots()[0], getAmountUpgrade());
-        return produce.getFirstItemOutput();
+      if (SlimefunUtils.isItemSimilar(inv.getItemInSlot(getInputSlots()[0]), itemStack, false, true)) {
+        return produce;
       }
 
     }
