@@ -286,13 +286,22 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
       ItemStack rest = inv.pushItem(output, getOutputSlots());
 
       if (rest != null) {
-        Bukkit.getScheduler().runTask(Supreme.inst(), () -> b.getWorld().dropItemNaturally(b.getLocation(), rest));
+        drop(b, rest);
       }
     }
 
     processing.remove(b);
     progressTime.put(b, 0);
     invalidStatus(inv, MaterialCompat.safe(XMaterial.BLACK_STAINED_GLASS_PANE), " ");
+  }
+
+  /** @implNote At once where that is allowed, since a task planned for the next tick is lost when the server stops. */
+  private static void drop(Block b, ItemStack rest) {
+    if (Bukkit.isPrimaryThread()) {
+      b.getWorld().dropItemNaturally(b.getLocation(), rest);
+    } else {
+      Bukkit.getScheduler().runTask(Supreme.inst(), () -> b.getWorld().dropItemNaturally(b.getLocation(), rest));
+    }
   }
 
   private static boolean isPiledUp(Block b, ItemStack production) {
