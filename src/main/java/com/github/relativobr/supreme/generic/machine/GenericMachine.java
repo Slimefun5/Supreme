@@ -26,6 +26,7 @@ import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import javax.annotation.Nonnull;
 import javax.annotation.ParametersAreNonnullByDefault;
 import me.mrCookieSlime.CSCoreLibPlugin.general.Inventory.ChestMenu;
@@ -36,7 +37,9 @@ import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
 import me.mrCookieSlime.Slimefun.api.inventory.DirtyChestMenu;
+import me.mrCookieSlime.Slimefun.api.inventory.InventoryFit;
 import me.mrCookieSlime.Slimefun.api.item_transport.ItemTransportFlow;
+import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.entity.Player;
@@ -318,27 +321,19 @@ public class GenericMachine extends AContainer implements NotHopperable, RecipeD
     return getProcessing(b) != null;
   }
 
+  /** Whether the output slots lack room for the whole result. */
   protected boolean notHasSpaceOutput(BlockMenu inv, ItemStack[] result) {
-    int requiredSpace = result.length;
-    int availableSpace = 0;
-    for (int slot : getOutputSlots()) {
-      ItemStack itemInSlot = inv.getItemInSlot(slot);
-      if (itemInSlot == null) {
-        availableSpace++;
-      } else {
-        for (ItemStack stack : result) {
-          if (SlimefunUtils.isItemSimilar(itemInSlot, stack, false, false)
-              && itemInSlot.getAmount() < itemInSlot.getMaxStackSize()) {
-            availableSpace++;
-            break;
-          }
-        }
-      }
-      if (availableSpace >= requiredSpace) {
-        return false;
-      }
-    }
-    return true;
+    ItemStack[] present = Arrays.stream(result).filter(Objects::nonNull).toArray(ItemStack[]::new);
+    return !InventoryFit.fitAll(inv.toInventory(), present, getOutputSlots());
+  }
+
+  /** One of each item, which is what a machine that hands out single items needs room for. */
+  protected static ItemStack[] singlesOf(ItemStack[] result) {
+    return Arrays.stream(result).filter(Objects::nonNull).map(item -> {
+      ItemStack single = item.clone();
+      single.setAmount(1);
+      return single;
+    }).toArray(ItemStack[]::new);
   }
 
   private void nextProcessing(Block b, BlockMenu inv) {
@@ -412,6 +407,10 @@ public class GenericMachine extends AContainer implements NotHopperable, RecipeD
   }
 
   private void revertConsumedItem(Block b, BlockMenu inv) {
+    if (getConsumedItems(b) == null) {
+      return;
+    }
+
     for (Map.Entry<ItemStack, Integer> consumedEntry : getConsumedItems(b).entrySet()) {
       ItemStack consumedItem = consumedEntry.getKey();
       int amount = consumedEntry.getValue();
@@ -421,7 +420,10 @@ public class GenericMachine extends AContainer implements NotHopperable, RecipeD
           int stackSize = Math.min(maxStackSize, amount);
           ItemStack returnItem = consumedItem.clone();
           returnItem.setAmount(stackSize);
-          inv.pushItem(returnItem, getInputSlots());
+          ItemStack rest = inv.pushItem(returnItem, getInputSlots());
+          if (rest != null) {
+            Bukkit.getScheduler().runTask(Supreme.inst(), () -> b.getWorld().dropItemNaturally(b.getLocation(), rest));
+          }
           amount -= stackSize;
         }
       }

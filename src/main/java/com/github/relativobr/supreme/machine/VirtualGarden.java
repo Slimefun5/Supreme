@@ -146,7 +146,7 @@ public class VirtualGarden extends SimpleItemWithLargeContainerMachine {
     if (isProcessing(b)) {
 
       ItemStack[] recipeOutput = processing.get(b).getOutput();
-      if (notHasSpaceOutput(inv, recipeOutput)) {
+      if (notHasSpaceOutput(inv, singlesOf(recipeOutput))) {
         updateStatusOutputFull(inv);
         return;
       }
