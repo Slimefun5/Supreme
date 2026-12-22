@@ -170,7 +170,11 @@ public class TechMutation extends SimpleItemContainerMachine implements Radioact
     final MobTechMutationGeneric itemProcessing = processing.get(b);
     if (itemProcessing == null) {
 
-      if (itemRecipe != null) {
+      if (itemRecipe != null && !inv.fits(itemRecipe.getOutput().item(), this.getOutputSlots())) {
+
+        invalidProgressBar(inv, "&cOutput is full");
+
+      } else if (itemRecipe != null) {
 
         inv.consumeItem(getInputSlots()[0], 1);
         inv.consumeItem(getInputSlots()[1], 1);

@@ -230,7 +230,8 @@ public class TechRobotic extends SimpleItemContainerMachine implements Radioacti
     for (AbstractItemRecipe produce : this.recipes) {
       ItemStack itemStack = produce.getFirstItemInput();
       itemStack.setAmount(getAmountUpgrade());
-      if (SlimefunUtils.isItemSimilar(inv.getItemInSlot(getInputSlots()[0]), itemStack, false, true)) {
+      if (SlimefunUtils.isItemSimilar(inv.getItemInSlot(getInputSlots()[0]), itemStack, false, true)
+          && inv.fits(produce.getFirstItemOutput(), this.getOutputSlots())) {
         inv.consumeItem(getInputSlots()[0], getAmountUpgrade());
         return produce.getFirstItemOutput();
       }
