@@ -143,8 +143,8 @@ public class Supreme extends JavaPlugin implements SlimefunAddon {
     if (!hasRequiredSlimefun()) {
       log(Level.SEVERE, "Supreme needs Slimefun " + MINIMUM_SLIMEFUN + " or newer, but this server runs "
           + Slimefun.getVersion() + ". Supreme stays disabled. Update Slimefun, then restart the server."
-          + " Until then do not break the machines and blocks of Supreme: for now they are plain blocks, and breaking one"
-          + " loses its contents.");
+          + " Until then do not break or place the machines and blocks of Supreme: for now they are plain blocks, so"
+          + " breaking one loses it with its contents, and one placed now stays plain.");
       getServer().getPluginManager().disablePlugin(this);
       return;
     }
