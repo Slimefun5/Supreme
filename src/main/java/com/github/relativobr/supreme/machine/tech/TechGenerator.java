@@ -34,9 +34,12 @@ import me.mrCookieSlime.Slimefun.Objects.handlers.BlockTicker;
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenuPreset;
+import me.mrCookieSlime.Slimefun.api.inventory.InventoryFit;
+import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
+import org.bukkit.entity.Item;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.inventory.ItemStack;
@@ -45,10 +48,10 @@ import org.bukkit.inventory.meta.ItemMeta;
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Collectors;
 
 public class TechGenerator extends SimpleItemContainerMachine implements Radioactive {
@@ -63,8 +66,10 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
       SlimefunItems.HEATING_COIL.item(), SupremeComponents.CARRIAGE_MACHINE.item()};
 
   public static final List<AbstractItemRecipe> receitasParaProduzir = new ArrayList<>();
-  private Map<Block, ItemStack> processing = new HashMap<>();
-  private Map<Block, Integer> progressTime = new HashMap<>();
+  private static final int PILE_SIZE = 32;
+  private static final double PILE_RADIUS = 2;
+  private Map<Block, ItemStack> processing = new ConcurrentHashMap<>();
+  private Map<Block, Integer> progressTime = new ConcurrentHashMap<>();
   private int speed = 1;
 
   public TechGenerator(SlimefunItemStack item, ItemStack[] recipe) {
@@ -236,11 +241,7 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
 
       if (this.getProgressTime(b) <= 0) {
 
-        checkCloneOutput(inv, itemProduction.clone());
-
-        processing.put(b, null);
-        progressTime.put(b, 0);
-        invalidStatus(inv, MaterialCompat.safe(XMaterial.BLACK_STAINED_GLASS_PANE), " ");
+        finishProduction(b, inv, itemProduction);
 
       } else {
         final ItemStack validRecipeItem = validRecipeItem(inv);
@@ -251,7 +252,7 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
 
         } else {
 
-          processing.put(b, null);
+          processing.remove(b);
           progressTime.put(b, 0);
           invalidStatus(inv, MaterialCompat.safe(XMaterial.BLACK_STAINED_GLASS_PANE), " ");
         }
@@ -259,35 +260,71 @@ public class TechGenerator extends SimpleItemContainerMachine implements Radioac
     }
   }
 
-  private void checkCloneOutput(BlockMenu inv, ItemStack itemStack) {
-    itemStack.setAmount(Supreme.getSupremeOptions().getMaxAmountTechGenerator());
-    inv.pushItem(itemStack, this.getOutputSlots());
-    buildSlotProcess(inv.getItemInSlot(getInputSlots()[1]), itemStack, inv);
-    buildSlotProcess(inv.getItemInSlot(getInputSlots()[2]), itemStack, inv);
-    buildSlotProcess(inv.getItemInSlot(getInputSlots()[3]), itemStack, inv);
-    buildSlotProcess(inv.getItemInSlot(getInputSlots()[4]), itemStack, inv);
+  /**
+   * @implNote What does not fit is dropped on the main thread, where that is allowed. Until then the production stays
+   *           finished, so this may be called again and does nothing the second time. With clone cards one production is
+   *           over a thousand items every few seconds, which is why it waits beside a pile of them.
+   */
+  private void finishProduction(Block b, BlockMenu inv, ItemStack production) {
+    if (processing.get(b) != production || getProgressTime(b) > 0 || !equals(BlockStorage.check(b))) {
+      return;
+    }
+
+    ItemStack[] outputs = outputsOf(inv, production);
+
+    if (!InventoryFit.fitAll(inv.toInventory(), outputs, getOutputSlots())) {
+      if (!Bukkit.isPrimaryThread()) {
+        Bukkit.getScheduler().runTask(Supreme.inst(), () -> finishProduction(b, inv, production));
+        return;
+      } else if (isPiledUp(b, production)) {
+        invalidStatus(inv, "&cOutput full");
+        return;
+      }
+    }
+
+    for (ItemStack output : outputs) {
+      ItemStack rest = inv.pushItem(output, getOutputSlots());
+
+      if (rest != null) {
+        Bukkit.getScheduler().runTask(Supreme.inst(), () -> b.getWorld().dropItemNaturally(b.getLocation(), rest));
+      }
+    }
+
+    processing.remove(b);
+    progressTime.put(b, 0);
+    invalidStatus(inv, MaterialCompat.safe(XMaterial.BLACK_STAINED_GLASS_PANE), " ");
   }
 
-  private void buildSlotProcess(ItemStack input, ItemStack itemStack, BlockMenu inv) {
-    if (input != null && itemStack != null) {
-      SlimefunItem slimefunItem = SlimefunItem.getByItem(input);
-      if (slimefunItem instanceof MobTech) {
-        final MobTech mobTech = (MobTech) slimefunItem;
-        if (mobTech.getMobTechType() == MobTechType.ROBOTIC_CLONING
-            || mobTech.getMobTechType() == MobTechType.MUTATION_LUCK) {
-          int amount = Math.min(input.getAmount() * mobTech.getMobTechTier(),
-              Supreme.getSupremeOptions().getMaxAmountTechGenerator());
-          itemStack.setAmount(amount);
-          inv.pushItem(itemStack, this.getOutputSlots());
-          if (mobTech.getMobTechTier() >= 4) {
-            inv.pushItem(itemStack, this.getOutputSlots());
-          }
-          if (mobTech.getMobTechTier() >= 6) {
-            inv.pushItem(itemStack, this.getOutputSlots());
-          }
-          if (mobTech.getMobTechTier() >= 9) {
-            inv.pushItem(itemStack, this.getOutputSlots());
-          }
+  private static boolean isPiledUp(Block b, ItemStack production) {
+    return b.getWorld().getNearbyEntities(b.getLocation(), PILE_RADIUS, PILE_RADIUS, PILE_RADIUS).stream()
+        .filter(entity -> entity instanceof Item && ((Item) entity).getItemStack().getType() == production.getType())
+        .count() >= PILE_SIZE;
+  }
+
+  private ItemStack[] outputsOf(BlockMenu inv, ItemStack production) {
+    List<ItemStack> outputs = new ArrayList<>();
+    outputs.add(CustomItemStack.create(production, Supreme.getSupremeOptions().getMaxAmountTechGenerator()));
+
+    for (int card = 1; card <= 4; card++) {
+      addClones(outputs, inv.getItemInSlot(getInputSlots()[card]), production);
+    }
+
+    return outputs.toArray(new ItemStack[0]);
+  }
+
+  private void addClones(List<ItemStack> outputs, ItemStack card, ItemStack production) {
+    SlimefunItem slimefunItem = card == null ? null : SlimefunItem.getByItem(card);
+
+    if (slimefunItem instanceof MobTech) {
+      MobTech mobTech = (MobTech) slimefunItem;
+
+      if (mobTech.getMobTechType() == MobTechType.ROBOTIC_CLONING || mobTech.getMobTechType() == MobTechType.MUTATION_LUCK) {
+        int tier = mobTech.getMobTechTier();
+        int amount = Math.min(card.getAmount() * tier, Supreme.getSupremeOptions().getMaxAmountTechGenerator());
+        int copies = 1 + (tier >= 4 ? 1 : 0) + (tier >= 6 ? 1 : 0) + (tier >= 9 ? 1 : 0);
+
+        for (int copy = 0; copy < copies && amount > 0; copy++) {
+          outputs.add(CustomItemStack.create(production, amount));
         }
       }
     }
