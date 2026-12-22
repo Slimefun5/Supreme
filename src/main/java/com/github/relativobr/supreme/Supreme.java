@@ -11,6 +11,7 @@ import com.github.relativobr.supreme.util.CompatibilySupremeLegacyItem;
 import com.github.relativobr.supreme.util.SupremeOptions;
 import com.github.relativobr.supreme.util.SupremePowerSection;
 import io.github.thebusybiscuit.slimefun5.api.SlimefunAddon;
+import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.config.Config;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.updater.BlobBuildUpdater;
 import java.util.ArrayList;
@@ -20,6 +21,8 @@ import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public class Supreme extends JavaPlugin implements SlimefunAddon {
+
+  private static final String MINIMUM_SLIMEFUN = "5.3.3.8";
 
   private static Supreme instance;
   private static SupremeOptions supremeOptions = null;
@@ -137,6 +140,13 @@ public class Supreme extends JavaPlugin implements SlimefunAddon {
 
     instance = this;
 
+    if (!hasRequiredSlimefun()) {
+      log(Level.SEVERE, "Supreme needs Slimefun " + MINIMUM_SLIMEFUN + " or newer, but this server runs "
+          + Slimefun.getVersion() + ". Supreme stays disabled. Update Slimefun, then restart the server.");
+      getServer().getPluginManager().disablePlugin(this);
+      return;
+    }
+
     Supreme.inst().log(Level.INFO, "########################################");
     Supreme.inst().log(Level.INFO, "      Supreme - By RelativoBR      ");
     Supreme.inst().log(Level.INFO, "########################################");
@@ -169,6 +179,20 @@ public class Supreme extends JavaPlugin implements SlimefunAddon {
     registerItemTranslations();
     registerMobTechResolver();
 
+  }
+
+  /**
+   * @implNote Asks for the newest core class the machines use instead of comparing versions, which a build of
+   *           Slimefun's own need not number. Without it each machine throws, and Slimefun removes a machine that
+   *           throws four times, contents included.
+   */
+  private static boolean hasRequiredSlimefun() {
+    try {
+      Class.forName("me.mrCookieSlime.Slimefun.api.inventory.InventoryFit", false, Supreme.class.getClassLoader());
+      return true;
+    } catch (ClassNotFoundException tooOld) {
+      return false;
+    }
   }
 
   /**
