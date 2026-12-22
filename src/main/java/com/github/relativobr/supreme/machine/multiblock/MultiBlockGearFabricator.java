@@ -94,7 +94,7 @@ public class MultiBlockGearFabricator extends MultiBlockMachine implements NotPl
           for (int i = 0; i < inv.getContents().length; i++) {
             ItemStack item = inv.getItem(i);
             if (item != null) {
-              InventoryCompat.consumeSlot(inv, i, input[i].getAmount(), false);
+              InventoryCompat.consumeSlot(inv, i, input[i].getAmount(), true);
             }
           }
 

@@ -85,12 +85,7 @@ public class MultiBlockCoreFabricator extends MultiBlockMachine implements NotPl
             return;
           }
 
-          for (int i = 0; i < inv.getContents().length; i++) {
-            ItemStack item = inv.getItem(i);
-            if (item != null) {
-              InventoryCompat.consumeSlot(inv, i, input[i].getAmount(), false);
-            }
-          }
+          consumeInputs(inv, input);
 
           Bukkit.getScheduler().runTaskLater(Supreme.inst(),
               () -> CompatUtils.playSound(dispenser.getLocation(), "BLOCK_LAVA_EXTINGUISH", 1F, 1F), 55L);
@@ -99,7 +94,9 @@ public class MultiBlockCoreFabricator extends MultiBlockMachine implements NotPl
                 () -> CompatUtils.playSound(dispenser.getLocation(), "BLOCK_METAL_PLACE", 7F, 1F), i * 5L);
           }
 
-          outputInv.addItem(crafted);
+          for (ItemStack rest : outputInv.addItem(crafted).values()) {
+            dispenser.getWorld().dropItemNaturally(dispenser.getLocation(), rest);
+          }
         }
 
         return;
@@ -111,18 +108,23 @@ public class MultiBlockCoreFabricator extends MultiBlockMachine implements NotPl
 
   /**
    * The dispenser as it will hold once the recipe's inputs are taken, so the output may use the space they free.
+   * An emptied bottle or bucket stays in it, as at the enhanced crafting table.
    */
   private static Inventory contentsAfterCrafting(Inventory inv, ItemStack[] input) {
     Inventory after = Bukkit.createInventory(null, inv.getSize());
     for (int i = 0; i < inv.getSize(); i++) {
       ItemStack item = inv.getItem(i);
-      int remaining = item == null ? 0 : item.getAmount() - (input[i] == null ? 0 : input[i].getAmount());
-      if (remaining > 0) {
-        ItemStack left = item.clone();
-        left.setAmount(remaining);
-        after.setItem(i, left);
+      after.setItem(i, item == null ? null : item.clone());
+    }
+    consumeInputs(after, input);
+    return after;
+  }
+
+  private static void consumeInputs(Inventory inv, ItemStack[] input) {
+    for (int i = 0; i < input.length; i++) {
+      if (input[i] != null) {
+        InventoryCompat.consumeSlot(inv, i, input[i].getAmount(), true);
       }
     }
-    return after;
   }
 }
