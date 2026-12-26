@@ -7,14 +7,14 @@ SUPREME_ADAMANTIUM_AXE:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Axe of Adamantium"
+    - "&f&lAn Axe Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_BOOTS:
   name: "&f&lAdamantium Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Boots of Adamantium"
+    - "&f&lA Pair of Boots Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_CAPACITOR:
   name: "&9Adamantium Capacitor"
@@ -29,28 +29,28 @@ SUPREME_ADAMANTIUM_CHESTPLATE:
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Chestplate of Adamantium"
+    - "&f&lA Chestplate Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_HELMET:
   name: "&f&lAdamantium Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Helmet of Adamantium"
+    - "&f&lA Helmet Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_LEGGINGS:
-  name: "&f&lAdamantium Legging"
+  name: "&f&lAdamantium Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legging of Adamantium"
+    - "&f&lA Pair of Leggings Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_PICKAXE:
   name: "&f&lAdamantium Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Pickaxe of Adamantium"
+    - "&f&lA Pickaxe Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_PLATE:
   name: "&aAdamantium Plate"
@@ -62,47 +62,47 @@ SUPREME_ADAMANTIUM_SHOVEL:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Shovel of Adamantium"
+    - "&f&lA Shovel Forged from Adamantium"
 
 SUPREME_ADAMANTIUM_SWORD:
   name: "&f&lAdamantium Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Sword of Adamantium"
+    - "&f&lA Sword Forged from Adamantium"
 
 SUPREME_ALLOY_ADAMANTIUM:
-  name: "&aAlloy Adamantium"
+  name: "&aAdamantium Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_AURUM:
-  name: "&aAlloy Aurum"
+  name: "&aAurum Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_IRIDIUM:
-  name: "&aAlloy Iridium"
+  name: "&aIridium Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_MANGANESE:
-  name: "&aAlloy Manganese"
+  name: "&aManganese Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_PLATINUM:
-  name: "&aAlloy Platinum"
+  name: "&aPlatinum Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_TITANIUM:
-  name: "&aAlloy Titanium"
+  name: "&aTitanium Alloy Ingot"
   type:
     - "&7&oComponents"
 
 SUPREME_ALLOY_ZIRCONIUM:
-  name: "&aAlloy Zirconium"
+  name: "&aZirconium Alloy Ingot"
   type:
     - "&7&oComponents"
 
@@ -114,46 +114,46 @@ SUPREME_AQUA_GENERATOR:
     - "&6Advanced Generator"
 
 SUPREME_ATTRIBUTE_BOMB:
-  name: "&aAttribute Bomb"
+  name: "&aBomb Attribute"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super bomb attribute with special effects"
+    - "&7A fantastical bomb attribute with special effects"
 
 SUPREME_ATTRIBUTE_FORTUNE:
   name: "&aAttribute Fortune"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super fortune attribute with special effects"
+    - "&7A bountiful fortune attribute with special effects"
 
 SUPREME_ATTRIBUTE_IMPETUS:
   name: "&aAttribute Impetus"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super impetus attribute with special effects"
+    - "&7An encouraging impetus attribute with special effects"
 
 SUPREME_ATTRIBUTE_MAGIC:
   name: "&aAttribute Magic"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super magic attribute with special effects"
+    - "&7A mystical magic attribute with special effects"
 
 SUPREME_AURUM_AXE:
   name: "&f&lAurum Axe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Axe of Aurum"
+    - "&f&lAn Axe Forged from Aurum"
 
 SUPREME_AURUM_BOOTS:
   name: "&f&lAurum Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Boots of Aurum"
+    - "&f&lA Pair of Boots Forged from Aurum"
 
 SUPREME_AURUM_CAPACITOR:
   name: "&9Aurum Capacitor"
@@ -168,28 +168,28 @@ SUPREME_AURUM_CHESTPLATE:
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Chestplate of Aurum"
+    - "&f&lA Chestplate Forged from Aurum"
 
 SUPREME_AURUM_HELMET:
   name: "&f&lAurum Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Helmet of Aurum"
+    - "&f&lA Helmet Forged from Aurum"
 
 SUPREME_AURUM_LEGGINGS:
   name: "&f&lAurum Legging"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legging of Aurum"
+    - "&f&lA Pair of Leggings Forged from Aurum"
 
 SUPREME_AURUM_PICKAXE:
   name: "&f&lAurum Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Pickaxe of Aurum"
+    - "&f&lA Pickaxe Forged from Aurum"
 
 SUPREME_AURUM_PLATE:
   name: "&aAurum Plate"
@@ -201,21 +201,21 @@ SUPREME_AURUM_SHOVEL:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Shovel of Aurum"
+    - "&f&lA Shovel Forged from Aurum"
 
 SUPREME_AURUM_SWORD:
   name: "&f&lAurum Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Sword of Aurum"
+    - "&f&lA Sword Forged from Aurum"
 
 SUPREME_AXE_EPIC:
   name: "&d&lEpic Axe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Epic Axe of Thornium"
+    - "&f&lAn Epic Axe of Thornium"
 
 SUPREME_AXE_LEGENDARY:
   name: "&6&lLegendary Axe"
@@ -250,7 +250,7 @@ SUPREME_AXE_THORNIUM:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Axe of Thornium"
+    - "&f&lAn Axe Forged from Thornium"
 
 SUPREME_BASIC_AQUA_GENERATOR:
   name: "&9Basic Aqua Generator"
@@ -297,640 +297,640 @@ SUPREME_BOOTS_EPIC:
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Epic boots of Thornium"
+    - "&f&lAn Epic Pair of Boots Forged from Thornium"
 
 SUPREME_BOOTS_LEGENDARY:
   name: "&6&lLegendary Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legendary boots of Thornium"
+    - "&f&lA Legendary Pair of Boots Forged from Thornium"
 
 SUPREME_BOOTS_MAGIC:
   name: "&a&lMagic Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Magic boots of Thornium"
+    - "&f&lA Magic Pair of Boots Forged from Thornium"
 
 SUPREME_BOOTS_RARE:
   name: "&b&lRare Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Rare boots of Thornium"
+    - "&f&lA Rare Pair of Boots Forged from Thornium"
 
 SUPREME_BOOTS_SUPREME:
   name: "&4&lSupreme Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Supreme boots of Thornium"
+    - "&f&lA Supreme Pair of Boots Forged from Thornium"
 
 SUPREME_BOOTS_THORNIUM:
   name: "&f&lThornium boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA boots of Thornium"
+    - "&f&lA Pair of Boots Forged from Thornium"
 
 SUPREME_BOW_EPIC:
   name: "&d&lEpic Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Epic Bow of Thornium"
+    - "&f&lAn Epic Bow Forged from Thornium"
 
 SUPREME_BOW_LEGENDARY:
   name: "&6&lLegendary Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Legendary Bow of Thornium"
+    - "&f&lA Legendary Bow Forged from Thornium"
 
 SUPREME_BOW_MAGIC:
   name: "&a&lMagic Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Magic Bow of Thornium"
+    - "&f&lA Magic Bow Forged from Thornium"
 
 SUPREME_BOW_RARE:
   name: "&b&lRare Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Rare Bow of Thornium"
+    - "&f&lA Rare Bow Forged from Thornium"
 
 SUPREME_BOW_SUPREME:
   name: "&4&lSupreme Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Supreme Bow of Thornium"
+    - "&f&lA Supreme Bow Forged from Thornium"
 
 SUPREME_BOW_THORNIUM:
   name: "&f&lThornium Bow"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Bow of Thornium"
+    - "&f&lA Bow Forged from Thornium"
 
 SUPREME_CARD_ALUMINUM_BRASS:
-  name: "&bCard Machine Aluminum Brass Ingot"
+  name: "&bCartridge for Aluminum Brass Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Aluminum Brass Ingot"
+    - "&fSet the Tech Generator to produce Aluminum Brass Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_ALUMINUM_BRONZE:
-  name: "&bCard Machine Aluminum Bronze Ingot"
+  name: "&bCartridge for Aluminum Bronze Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Aluminum Bronze Ingot"
+    - "&fSet the Tech Generator to produce Aluminum Bronze Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_ALUMINUM_DUST:
-  name: "&bCard Machine Aluminum Dust"
+  name: "&bCartridge for Aluminum Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Aluminum Dust"
+    - "&fSet the Tech Generator to produce Aluminum Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_AMETHYST:
-  name: "&bCard Machine Ametista"
+  name: "&bCartridge for Amethyst"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Ametista"
+    - "&fSet the Tech Generator to produce Amethyst Shards"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_ANDESITE:
-  name: "&bCard Machine Andesite"
+  name: "&bCartridge for Andesite"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Andesite"
+    - "&fSet the Tech Generator to produce Andesite"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_APPLE:
-  name: "&bCard Machine Apple"
+  name: "&bCartridge for Apples"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Apple"
+    - "&fSet the Tech Generator to produce Apples"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_BATTERY:
-  name: "&bCard Machine Battery"
+  name: "&bCartridge for Batteries"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Battery"
+    - "&fSet the Tech Generator to produce Batteries"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_BILLON:
-  name: "&bCard Machine Billon Ingot"
+  name: "&bCartridge for Billon Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Billon Ingot"
+    - "&fSet the Tech Generator to produce Billon Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_BLAZE_ROD:
-  name: "&bCard Machine Blaze Rod"
+  name: "&bCartridge for Blaze Rods"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Blaze Rod"
+    - "&fSet the Tech Generator to produce Blaze Rods"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_BRASS:
-  name: "&bCard Machine Brass Ingot"
+  name: "&bCartridge for Brass Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Brass Ingot"
+    - "&fSet the Tech Generator to produce Brass Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_BRONZE:
-  name: "&bCard Machine Bronze Ingot"
+  name: "&bCartridge for Bronze Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Bronze Ingot"
+    - "&fSet the Tech Generator to produce Bronze Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_CARBON:
-  name: "&bCard Machine Carbon"
+  name: "&bCartridge for Carbon"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Carbon"
+    - "&fSet the Tech Generator to produce Carbon"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_CARBONADO:
-  name: "&bCard Machine Carbonado"
+  name: "&bCartridge for Carbonados"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Carbonado"
+    - "&fSet the Tech Generator to produce Carbonados"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_CARBON_PRESS:
-  name: "&bCard Machine Compressed Carbon"
+  name: "&bCartridge for Compressed Carbon"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Compressed Carbon"
+    - "&fSet the Tech Generator to produce Compressed Carbon"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_CLAY:
-  name: "&bCard Machine Clay"
+  name: "&bCartridge for Clay"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Clay"
+    - "&fSet the Tech Generator to produce Clay"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_COAL:
-  name: "&bCard Machine Coal"
+  name: "&bCartridge for Coal"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Coal"
+    - "&fSet the Tech Generator to produce Coal"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_COBALT:
-  name: "&bCard Machine Cobalt"
+  name: "&bCartridge for Cobalt Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Cobalt"
+    - "&fSet the Tech Generator to produce Cobalt Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_COPPER:
-  name: "&bCard Machine Copper"
+  name: "&bCartridge for Copper"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Copper"
+    - "&fSet the Tech Generator to produce Copper"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_COPPER_DUST:
-  name: "&bCard Machine Copper Dust"
+  name: "&bCartridge for Copper Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Copper Dust"
+    - "&fSet the Tech Generator to produce Copper Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_CORINTHIAN_BRONZE:
-  name: "&bCard Machine Corinthian Bronze Ingot"
+  name: "&bCartridge for Corinthian Bronze Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Corinthian Bronze Ingot"
+    - "&fSet the Tech Generator to produce Corinthian Bronze Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_DAMASCUS:
-  name: "&bCard Machine Damascus"
+  name: "&bCartridge for Damascus Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Damascus"
+    - "&fSet the Tech Generator to produce Damascus Steel Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_DIAMOND:
-  name: "&bCard Machine Diamond"
+  name: "&bCartridge for Diamonds"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Diamond"
+    - "&fSet the Tech Generator to produce Diamonds"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_DIORITE:
-  name: "&bCard Machine Diorite"
+  name: "&bCartridge for Diorite"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Diorite"
+    - "&fSet the Tech Generator to produce Diorite"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_DURALUMIN:
-  name: "&bCard Machine Duralumin Ingot"
+  name: "&bCartridge for Duralumin Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Duralumin Ingot"
+    - "&fSet the Tech Generator to produce Duralumin Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_ELECTRIC_MOTOR:
-  name: "&bCard Machine Electric Motor"
+  name: "&bCartridge for Electric Motors"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Electric Motor"
+    - "&fSet the Tech Generator to produce Electric Motors"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_ELECTRO_MAGNET:
-  name: "&bCard Machine Electro Magnet"
+  name: "&bCartridge for Electromagnets"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Electro Magnet"
+    - "&fSet the Tech Generator to produce Electromagnets"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_EMERALD:
-  name: "&bCard Machine Emerald"
+  name: "&bCartridge for Emeralds"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Emerald"
+    - "&fSet the Tech Generator to produce Emeralds"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_ENDSTONE:
-  name: "&bCard Machine Endstone"
+  name: "&bCartridge for Endstone"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Endstone"
+    - "&fSet the Tech Generator to produce Endstone"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_FERROSILICON:
-  name: "&bCard Machine Ferrosilicon"
+  name: "&bCartridge for Ferrosilicon"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Ferrosilicon"
+    - "&fSet the Tech Generator to produce Ferrosilicon"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_GLOW_INK_SAC:
-  name: "&bCard Machine Glow Ink Sac"
+  name: "&bCartridge for Glow Ink Sacs"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Glow Ink Sac"
+    - "&fSet the Tech Generator to produce Glow Ink Sacs"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_GOLD:
-  name: "&bCard Machine Gold"
+  name: "&bCartridge for Gold"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Gold"
+    - "&fSet the Tech Generator to produce Gold"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_GOLD24K:
-  name: "&bCard Machine Gold 24k"
+  name: "&bCartridge for 24k Gold"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Gold 24k"
+    - "&fSet the Tech Generator to produce 24 Carat Gold"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_GOLD_DUST:
-  name: "&bCard Machine Gold Dust"
+  name: "&bCartridge for Gold Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Gold Dust"
+    - "&fSet the Tech Generator to produce Gold Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_GRANITE:
-  name: "&bCard Machine Granite"
+  name: "&bCartridge for Granite"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Granite"
+    - "&fSet the Tech Generator to produce Granite"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_GRAVEL:
-  name: "&bCard Machine Gravel"
+  name: "&bCartridge for Gravel"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Gravel"
+    - "&fSet the Tech Generator to produce Gravel"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_HARDENED_METAL:
-  name: "&bCard Machine Hardened Metal Ingot"
+  name: "&bCartridge for Hardened Metal Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Hardened Metal Ingot"
+    - "&fSet the Tech Generator to produce Hardened Metal Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_HEATING_COIL:
-  name: "&bCard Machine Heating Coil"
+  name: "&bCartridge for Heating Coils"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Heating Coil"
+    - "&fSet the Tech Generator to produce Heating Coils"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_HONEY_BOTTLE:
-  name: "&bCard Machine Honey Bottle"
+  name: "&bCartridge for Honey Bottles"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Honey Bottle"
+    - "&fSet the Tech Generator to produce Honey Bottles"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_INK_SAC:
-  name: "&bCard Machine Ink Sac"
+  name: "&bCartridge for Ink Sacs"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Ink Sac"
+    - "&fSet the Tech Generator to produce Ink Sacs"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_IRON:
-  name: "&bCard Machine Iron"
+  name: "&bCartridge for Iron"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Iron"
+    - "&fSet the Tech Generator to produce Iron"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_IRON_DUST:
-  name: "&bCard Machine Iron Dust"
+  name: "&bCartridge for Iron Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Iron Dust"
+    - "&fSet the Tech Generator to produce Iron Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_LAPIS:
-  name: "&bCard Machine Lapiz"
+  name: "&bCartridge for Lapis"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Lapiz"
+    - "&fSet the Tech Generator to produce Lapis"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_LEAD_DUST:
-  name: "&bCard Machine Lead Dust"
+  name: "&bCartridge for Lead Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Lead Dust"
+    - "&fSet the Tech Generator to produce Lead Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_MAGNESIUM_DUST:
-  name: "&bCard Machine Magnesium Dust"
+  name: "&bCartridge for Magnesium Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Magnesium Dust"
+    - "&fSet the Tech Generator to produce Magnesium Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_MAGNET:
-  name: "&bCard Machine Magnet"
+  name: "&bCartridge for Magnets"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Magnet"
+    - "&fSet the Tech Generator to produce Magnets"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_NETHERITE:
-  name: "&bCard Machine Netherite"
+  name: "&bCartridge for Netherite"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Netherite"
+    - "&fSet the Tech Generator to produce Netherite Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_NETHER_STAR:
-  name: "&bCard Machine Nether Star"
+  name: "&bCartridge for Nether Stars"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Nether Star"
+    - "&fSet the Tech Generator to produce Nether Stars"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_NICKEL:
-  name: "&bCard Machine Nickel"
+  name: "&bCartridge for Nickel Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Nickel"
+    - "&fSet the Tech Generator to produce Nickel Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_PLASTIC_SHEET:
-  name: "&bCard Machine Plastic Sheet"
+  name: "&bCartridge for Plastic Sheets"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Plastic Sheet"
+    - "&fSet the Tech Generator to produce Plastic Sheets"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_QUARTZ:
-  name: "&bCard Machine Quartz"
+  name: "&bCartridge for Quartz"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Quartz"
+    - "&fSet the Tech Generator to produce Quartz"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_QUARTZ_BLOCK:
-  name: "&bCard Machine Quartz Block"
+  name: "&bCartridge for Quartz Blocks"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Quartz Block"
+    - "&fSet the Tech Generator to produce Quartz Blocks"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_REDSTONE:
-  name: "&bCard Machine Redstone"
+  name: "&bCartridge for Redstone"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Redstone"
+    - "&fSet the Tech Generator to produce Redstone"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_REDSTONE_ALLOY:
-  name: "&bCard Machine Redstone Alloy"
+  name: "&bCartridge for Redstone Alloy Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Redstone Alloy"
+    - "&fSet the Tech Generator to produce Redstone Alloy Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_REINFORCED_ALLOY:
-  name: "&bCard Machine Reinforced Alloy Ingot"
+  name: "&bCartridge for Reinforced Alloy Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Reinforced Alloy Ingot"
+    - "&fSet the Tech Generator to produce Reinforced Alloy Ingots"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_SAND:
-  name: "&bCard Machine Sand"
+  name: "&bCartridge for Sand"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Sand"
+    - "&fSet the Tech Generator to produce Sand"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_SILICON:
-  name: "&bCard Machine Silicon"
+  name: "&bCartridge for Silicon"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Silicon"
+    - "&fSet the Tech Generator to produce Silicon"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_SILVER_DUST:
-  name: "&bCard Machine Silver Dust"
+  name: "&bCartridge for Silver Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Silver Dust"
+    - "&fSet the Tech Generator to produce Silver Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_SLIME_BALL:
-  name: "&bCard Machine Slime Ball"
+  name: "&bCartridge for Slime Balls"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Slime Ball"
+    - "&fSet the Tech Generator to produce Slime Balls"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_SNOW:
-  name: "&bCard Machine Snow"
+  name: "&bCartridge for Snow"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Snow"
+    - "&fSet the Tech Generator to produce Snow"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_SOLDER:
-  name: "&bCard Machine Solder Ingot"
+  name: "&bCartridge for Solder Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Solder Ingot"
+    - "&fSet the Tech Generator to produce Solder Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_STEEL:
-  name: "&bCard Machine Steel"
+  name: "&bCartridge for Steel Ingots"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Steel"
+    - "&fSet the Tech Generator to produce Steel Ingots"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_STONE:
-  name: "&bCard Machine Stone"
+  name: "&bCartridge for Stone"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Stone"
+    - "&fSet the Tech Generator to produce Stone"
   stats:
     - "&eBasic Machine"
 
@@ -939,63 +939,63 @@ SUPREME_CARD_SULFATE:
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Sulfate"
+    - "&fSet the Tech Generator to produce Sulfate"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_SYNTHETIC_DIAMOND:
-  name: "&bCard Machine Synthetic Diamond"
+  name: "&bCartridge for Synthetic Diamonds"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Synthetic Diamond"
+    - "&fSet the Tech Generator to produce Synthetic Diamonds"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_SYNTHETIC_EMERALD:
-  name: "&bCard Machine Synthetic Emerald"
+  name: "&bCartridge for Synthetic Emeralds"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Synthetic Emerald"
+    - "&fSet the Tech Generator to produce Synthetic Emeralds"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_SYNTHETIC_SAPPHIRE:
-  name: "&bCard Machine Synthetic Sapphire"
+  name: "&bCartridge for Synthetic Sapphires"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Synthetic Sapphire"
+    - "&fSet the Tech Generator to produce Synthetic Sapphires"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CARD_TIN_DUST:
-  name: "&bCard Machine Tin Dust"
+  name: "&bCartridge for Tin Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Tin Dust"
+    - "&fSet the Tech Generator to produce Tin Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARD_WITHER_ROSE:
-  name: "&bCard Machine Wither Rose"
+  name: "&bCartridge for Wither Roses"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Wither Rose"
+    - "&fSet the Tech Generator to produce Wither Roses"
   stats:
     - "&eBasic Machine"
 
 SUPREME_CARD_ZINC_DUST:
-  name: "&bCard Machine Zinc Dust"
+  name: "&bCartridge for Zinc Dust"
   type:
     - "&7&oComponent"
   description:
-    - "&fChange to Production Zinc Dust"
+    - "&fSet the Tech Generator to produce Zinc Dust"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_CARRIAGE_MACHINE:
   name: "&aCarriage Machine"
@@ -1003,63 +1003,63 @@ SUPREME_CARRIAGE_MACHINE:
     - "&7&oAdvanced Components"
 
 SUPREME_CENTER_CARD_ADVANCED:
-  name: "&aAdvanced Component for Card"
+  name: "&cAdvanced &aCartridge Base"
   type:
     - "&7&oComponent"
   description:
-    - "&fComponent for Machine to produce items"
+    - "&fThe base of a Tech Generator Cartridge"
 
 SUPREME_CENTER_CARD_SIMPLE:
-  name: "&aBasic Component for Card"
+  name: "&aCartridge Base"
   type:
     - "&7&oComponent"
   description:
-    - "&fComponent for Machine to produce items"
+    - "&fThe base of a Tech Generator Cartridge"
 
 SUPREME_CENTER_CARD_ULTIMATE:
-  name: "&aUltimate Component for Card"
+  name: "&5Ultimate &aCartridge Base"
   type:
     - "&7&oComponent"
   description:
-    - "&fComponent for Machine to produce items"
+    - "&fThe base of a Tech Generator Cartridge"
 
 SUPREME_CETRUS_AQUA:
   name: "&aCetrus Aqua"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super aqua scepter"
+    - "&7The super-compressed essence of the aquatic"
 
 SUPREME_CETRUS_IGNIS:
   name: "&aCetrus Ignis"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super ignis scepter"
+    - "&7The super-compressed essence of heat"
 
 SUPREME_CETRUS_LUMIUM:
   name: "&aCetrus Lumium"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super lumium scepter"
+    - "&7The super-compressed essence formed of all energies"
 
 SUPREME_CETRUS_LUX:
   name: "&aCetrus Lux"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super lux scepter"
+    - "&7The super-compressed essence of light"
 
 SUPREME_CETRUS_VENTUS:
   name: "&aCetrus Ventus"
   type:
     - "&7&oMagical Components"
   description:
-    - "&7A super ventus scepter"
+    - "&7The super-compressed essence of wind"
 
 SUPREME_CHECK_INVENTORY:
-  name: "&bCheckInventory"
+  name: "&bInventory Checker"
   type:
     - "&7&oMachine"
   description:
@@ -1067,7 +1067,7 @@ SUPREME_CHECK_INVENTORY:
     - "&fall faces are being considered (find first)"
     - "&fif found, this block will light up"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_CHESTPLATE_EPIC:
@@ -1075,49 +1075,49 @@ SUPREME_CHESTPLATE_EPIC:
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Epic chestplate of Thornium"
+    - "&f&lAn Epic Chestplate Forged from Thornium"
 
 SUPREME_CHESTPLATE_LEGENDARY:
   name: "&6&lLegendary Chestplate"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legendary chestplate of Thornium"
+    - "&f&lA Legendary Chestplate Forged from Thornium"
 
 SUPREME_CHESTPLATE_MAGIC:
   name: "&a&lMagic Chestplate"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Magic chestplate of Thornium"
+    - "&f&lA Magic Chestplate Forged from Thornium"
 
 SUPREME_CHESTPLATE_RARE:
   name: "&b&lRare Chestplate"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Rare chestplate of Thornium"
+    - "&f&lA Rare Chestplate Forged from Thornium"
 
 SUPREME_CHESTPLATE_SUPREME:
   name: "&4&lSupreme Chestplate"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Supreme chestplate of Thornium"
+    - "&f&lA Supreme Chestplate Forged from Thornium"
 
 SUPREME_CHESTPLATE_THORNIUM:
   name: "&f&lThornium Chestplate"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA chestplate of Thornium"
+    - "&f&lA Chestplate Forged from Thornium"
 
 SUPREME_COAL_QUARRY:
   name: "&eCoal Quarry"
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_CONVEYANCE_MACHINE:
   name: "&aConveyance Machine"
@@ -1125,60 +1125,60 @@ SUPREME_CONVEYANCE_MACHINE:
     - "&7&oAdvanced Components"
 
 SUPREME_CORE_ACACIA_LOG:
-  name: "&aAcácia Suprema"
+  name: "&aSupreme Acacia"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super acacia"
+    - "&7The supreme form of acacia"
 
 SUPREME_CORE_ANDESITE:
-  name: "&aSupreme andesite"
+  name: "&aSupreme Andesite"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super andesite"
+    - "&7The supreme form of andesite"
 
 SUPREME_CORE_APPLE:
   name: "&aSupreme Apple"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super apple"
+    - "&7The supreme form of apple"
 
 SUPREME_CORE_BEEF:
-  name: "&aSupreme beef"
+  name: "&aSupreme Beef"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super beef"
+    - "&7The supreme form of beef"
 
 SUPREME_CORE_BEETROOT:
   name: "&aSupreme Beetroot"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super beetroot"
+    - "&7The supreme form of beetroot"
 
 SUPREME_CORE_BIRCH_LOG:
-  name: "&aBétula Supremo"
+  name: "&aSupreme Birch"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super birch"
+    - "&7The supreme form of birch"
 
 SUPREME_CORE_BLACK:
   name: "&aSupreme Black"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super black"
+    - "&7The supreme form of black"
 
 SUPREME_CORE_BLUE:
   name: "&aSupreme Blue"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super blue"
+    - "&7The supreme form of blue"
 
 SUPREME_CORE_CARROT:
   name: "&aSupreme Carrot"
@@ -1188,168 +1188,168 @@ SUPREME_CORE_CARROT:
     - "&7A Supreme Carrot"
 
 SUPREME_CORE_CHICKEN:
-  name: "&aSupreme chicken"
+  name: "&aSupreme Chicken"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super chicken"
+    - "&7The supreme form of chicken"
 
 SUPREME_CORE_CLAY:
-  name: "&aSupreme clay"
+  name: "&aSupreme Clay"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super clay"
+    - "&7The supreme form of clay"
 
 SUPREME_CORE_COAL:
-  name: "&aSupreme coal"
+  name: "&aSupreme Coal"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super coal"
+    - "&7The supreme form of coal"
 
 SUPREME_CORE_COD:
-  name: "&aSupreme cod"
+  name: "&aSupreme Cod"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super cod"
+    - "&7The supreme form of cod"
 
 SUPREME_CORE_CRIMSON_STEM:
-  name: "&aCrimson Supremo"
+  name: "&aSupreme Crimson"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super crimson"
+    - "&7The supreme form of crimson"
 
 SUPREME_CORE_CYAN:
   name: "&aSupreme Cyan"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super cyan"
+    - "&7The supreme form of cyan"
 
 SUPREME_CORE_DARK_OAK_LOG:
-  name: "&aDark Supremo"
+  name: "&aSupreme Dark Oak"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super dark"
+    - "&7The supreme form of dark oak"
 
 SUPREME_CORE_DIAMOND:
-  name: "&aSupreme diamond"
+  name: "&aSupreme Diamond"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super diamond"
+    - "&7The supreme form of diamond"
 
 SUPREME_CORE_DIORITE:
-  name: "&aSupreme diorite"
+  name: "&aSupreme Diorite"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super diorite"
+    - "&7The supreme form of diorite"
 
 SUPREME_CORE_EMERALD:
-  name: "&aSupreme emerald"
+  name: "&aSupreme Emerald"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super emerald"
+    - "&7The supreme form of emerald"
 
 SUPREME_CORE_ENDSTONE:
-  name: "&aSupreme endstone"
+  name: "&aSupreme Endstone"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super endstone"
+    - "&7The supreme form of endstone"
 
 SUPREME_CORE_GOLD:
-  name: "&aSupreme gold"
+  name: "&aSupreme Gold"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super gold"
+    - "&7The supreme form of gold"
 
 SUPREME_CORE_GRANITE:
-  name: "&aSupreme granite"
+  name: "&aSupreme Granite"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super granite"
+    - "&7The supreme form of granite"
 
 SUPREME_CORE_GRAVEL:
-  name: "&aSupreme gravel"
+  name: "&aSupreme Gravel"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super gravel"
+    - "&7The supreme form of gravel"
 
 SUPREME_CORE_GRAY:
   name: "&aSupreme Gray"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super gray"
+    - "&7The supreme form of gray"
 
 SUPREME_CORE_GREEN:
   name: "&aSupreme Green"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super green"
+    - "&7The supreme form of green"
 
 SUPREME_CORE_IRON:
-  name: "&aSupreme iron"
+  name: "&aSupreme Iron"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super iron"
+    - "&7The supreme form of iron"
 
 SUPREME_CORE_JUNGLE_LOG:
-  name: "&aJungle Suprema"
+  name: "&aSupreme Jungle Wood"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super jungle"
+    - "&7The supreme form of jungle wood"
 
 SUPREME_CORE_LAPIS:
-  name: "&aSupreme lapis"
+  name: "&aSupreme Lapis"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super lapis"
+    - "&7The supreme form of lapis"
 
 SUPREME_CORE_MELON:
   name: "&aSupreme Melon"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super melon"
+    - "&7The supreme form of melon"
 
 SUPREME_CORE_MUTTON:
-  name: "&aSupreme mutton"
+  name: "&aSupreme Mutton"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super mutton"
+    - "&7The supreme form of mutton"
 
 SUPREME_CORE_NETHERITE:
-  name: "&aSupreme netherite"
+  name: "&aSupreme Netherite"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super netherite"
+    - "&7The supreme form of netherite"
 
 SUPREME_CORE_OAK_LOG:
-  name: "&aCarvalho Supremo"
+  name: "&aSupreme Oak"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super oak"
+    - "&7The supreme form of oak"
 
 SUPREME_CORE_OF_ALLOY:
-  name: "&aCore of Alloy"
+  name: "&aCore of Alloys"
   type:
     - "&7&oMagical Components"
   description:
@@ -1357,7 +1357,7 @@ SUPREME_CORE_OF_ALLOY:
     - "&7that have been collected around the world."
 
 SUPREME_CORE_OF_BLOCK:
-  name: "&aCore of Block"
+  name: "&aCore of Blocks"
   type:
     - "&7&oMagical Components"
   description:
@@ -1365,7 +1365,7 @@ SUPREME_CORE_OF_BLOCK:
     - "&7that have been collected around the world."
 
 SUPREME_CORE_OF_COLOR:
-  name: "&aCore of Color"
+  name: "&aCore of Colors"
   type:
     - "&7&oMagical Components"
   description:
@@ -1386,7 +1386,7 @@ SUPREME_CORE_OF_LIFE:
     - "&7&oMagical Components"
   description:
     - "&7This core contains fragments of life"
-    - "&7that have been collected by the world."
+    - "&7that have been collected from the world."
 
 SUPREME_CORE_OF_NATURE:
   name: "&aCore of Nature"
@@ -1397,161 +1397,161 @@ SUPREME_CORE_OF_NATURE:
     - "&7that have been collected around the world."
 
 SUPREME_CORE_PINK:
-  name: "&aSupreme pink"
+  name: "&aSupreme Pink"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super pink"
+    - "&7The supreme form of pink"
 
 SUPREME_CORE_PORKCHOP:
-  name: "&aSupreme bacon"
+  name: "&aSupreme Bacon"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super bacon"
+    - "&7The supreme form of bacon"
 
 SUPREME_CORE_POTATO:
   name: "&aSupreme Potato"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super potato"
+    - "&7The supreme form of potato"
 
 SUPREME_CORE_PUMPKIN:
   name: "&aSupreme Pumpkin"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super pumpkin"
+    - "&7The supreme form of pumpkin"
 
 SUPREME_CORE_PURPLE:
   name: "&aSupreme Purple"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super purple"
+    - "&7The supreme form of purple"
 
 SUPREME_CORE_QUARTZ:
-  name: "&aSupreme quartz"
+  name: "&aSupreme Quartz"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super quartz"
+    - "&7The supreme form of quartz"
 
 SUPREME_CORE_RED:
   name: "&aSupreme Red"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super red"
+    - "&7The supreme form of red"
 
 SUPREME_CORE_REDSTONE:
-  name: "&aSupreme redstone"
+  name: "&aSupreme Redstone"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super redstone"
+    - "&7The supreme form of redstone"
 
 SUPREME_CORE_SALMON:
-  name: "&aSupreme salmon"
+  name: "&aSupreme Salmon"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super salmon"
+    - "&7The supreme form of salmon"
 
 SUPREME_CORE_SAND:
-  name: "&aSupreme sand"
+  name: "&aSupreme Sand"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super sand"
+    - "&7The supreme form of sand"
 
 SUPREME_CORE_SNOW:
-  name: "&aSupreme snow"
+  name: "&aSupreme Snow"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super snow"
+    - "&7The supreme form of snow"
 
 SUPREME_CORE_SPIDER_EYE:
-  name: "&aSupreme eye"
+  name: "&aSupreme Spider Eye"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super eye"
+    - "&7The supreme form of spider eyes"
 
 SUPREME_CORE_SPRUCE_LOG:
-  name: "&aPinheiro Supremo"
+  name: "&aSupreme Spruce"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super spruce"
+    - "&7The supreme form of spruce"
 
 SUPREME_CORE_STONE:
-  name: "&aSupreme cobblestone"
+  name: "&aSupreme Cobblestone"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super cobblestone"
+    - "&7The supreme form of cobblestone"
 
 SUPREME_CORE_STRING:
-  name: "&aSupreme lead"
+  name: "&aSupreme Lead"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super lead"
+    - "&7The supreme form of lead"
 
 SUPREME_CORE_SUGAR_CANE:
   name: "&aSupreme Sugar Cane"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super sugar cane"
+    - "&7The supreme form of sugar cane"
 
 SUPREME_CORE_SWEET_BERRIES:
-  name: "&aSupreme Barries"
+  name: "&aSupreme Berries"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super barries"
+    - "&7The supreme form of berries"
 
 SUPREME_CORE_TEAR:
-  name: "&aSupreme tear"
+  name: "&aSupreme Tear"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super tear"
+    - "&7The supreme form of tears"
 
 SUPREME_CORE_WARPED_STEM:
-  name: "&aWarped Supremo"
+  name: "&aSupreme Warped Wood"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super warped"
+    - "&7The supreme form of warped wood"
 
 SUPREME_CORE_WHEAT:
   name: "&aSupreme Wheat"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super wheat"
+    - "&7The supreme form of wheat"
 
 SUPREME_CORE_WITHER_ROSE:
-  name: "&aRosa Suprema"
+  name: "&aSupreme Wither Rose"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super rose"
+    - "&7The supreme form of rose"
 
 SUPREME_CORE_YELLOW:
   name: "&aSupreme Yellow"
   type:
     - "&7&oCore Components"
   description:
-    - "&7A super yellow"
+    - "&7The supreme form of yellow"
 
 SUPREME_CRYSTALLIZER_MACHINE:
-  name: "&aCrystallizer Machine"
+  name: "&aCrystallization Machine"
   type:
     - "&7&oAdvanced Components"
 
@@ -1560,7 +1560,7 @@ SUPREME_DIAMOND_QUARRY:
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_DUST_AMETHYST:
   name: "&aAmethyst Dust"
@@ -1582,27 +1582,27 @@ SUPREME_ELECTRIC_CORE_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fCraft resource of core"
+    - "&fCompress resources to their purest form"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_ELECTRIC_CORE_II:
-  name: "&bElectric Core Machine II"
+  name: "&cAdvanced &bCore Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft resource of core"
+    - "&fCompress resources to their purest form at a faster rate"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_ELECTRIC_CORE_III:
-  name: "&bElectric Core Machine III"
+  name: "&5Ultimate &bCore Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft resource of core"
+    - "&fCompress resources to their purest form at an alarming rate"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -1612,27 +1612,27 @@ SUPREME_ELECTRIC_CRAFTER_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fCraft Items"
+    - "&fCraft certain items"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_ELECTRIC_CRAFTER_II:
-  name: "&bElectric Crafter II"
+  name: "&cAdvanced &bElectric Crafter"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Craft Items"
+    - "&fCraft certain items faster"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_ELECTRIC_CRAFTER_III:
-  name: "&bElectric Crafter III"
+  name: "&5Ultimate &bElectric Crafter"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Craft Items"
+    - "&fCraft certain items at an alarming rate"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -1642,27 +1642,27 @@ SUPREME_ELECTRIC_GEAR_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fCraft tier of gear"
+    - "&fAutomate fantastical gear"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_ELECTRIC_GEAR_II:
-  name: "&bElectric Gear Machine II"
+  name: "&cAdvanced &bGear Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft tier of gear"
+    - "&fAutomate fantastical gear fast"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_ELECTRIC_GEAR_III:
-  name: "&bElectric Gear Machine III"
+  name: "&5Ultimate &bGear Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft tier of gear"
+    - "&fAutomate fantastical gear at an alarming rate IM GOING TO KILL A FAMILY OF 3."
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -1677,56 +1677,56 @@ SUPREME_ELECTRIC_MAGICAL_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fCraft resource of magical"
+    - "&fForm pure and magical items"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_ELECTRIC_MAGICAL_II:
-  name: "&bElectric Magical Machine II"
+  name: "&cAdvanced &bMagical Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft resource of magical"
+    - "&fForm pure and magical items, automatically, and fast"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_ELECTRIC_MAGICAL_III:
-  name: "&bElectric Magical Machine III"
+  name: "&5Ultimate &bMagical Machine"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced craft resource of magical"
+    - "&fForm pure and magical items automatically yet at an alarming rate"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
 
 SUPREME_EMPTY_MOBTECH:
-  name: "&aEmpty MobTech"
+  name: "&aEmpty MobTech Container"
   type:
     - "&7&oComponent"
 
 SUPREME_FORGE_INGOT_I:
-  name: "&bForge Ingot"
+  name: "&bIngot Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge ingot resources."
+    - "&fforge ingots, mainly"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
     - "&8⇨ &e⚡ &71000 J Buffer"
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_FORGE_INGOT_II:
-  name: "&bForge Ingot II"
+  name: "&cAdvanced &bIngot Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge ingot resources."
+    - "&fforge ingots, mainly, but fast"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
@@ -1734,12 +1734,12 @@ SUPREME_FORGE_INGOT_II:
     - "&8⇨ &e⚡ &7100 J/s"
 
 SUPREME_FORGE_INGOT_III:
-  name: "&bForge Ingot III"
+  name: "&5Ultimate &bIngot Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge ingot resources."
+    - "&fforge ingots, mainly, at an alarming rate"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -1747,25 +1747,25 @@ SUPREME_FORGE_INGOT_III:
     - "&8⇨ &e⚡ &7300 J/s"
 
 SUPREME_FORGE_MAGICAL_I:
-  name: "&bForge Magical"
+  name: "&bMagic Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge magical resources."
+    - "&fforge resources magically"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
     - "&8⇨ &e⚡ &71000 J Buffer"
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_FORGE_MAGICAL_II:
-  name: "&bForge Magical II"
+  name: "&cAdvanced &bMagic Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge magical resources."
+    - "&fforge resources magically"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
@@ -1773,12 +1773,12 @@ SUPREME_FORGE_MAGICAL_II:
     - "&8⇨ &e⚡ &7100 J/s"
 
 SUPREME_FORGE_MAGICAL_III:
-  name: "&bForge Magical III"
+  name: "&5Ultimate &bMagic Forge"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to"
-    - "&fforge magical resources."
+    - "&fforge resources magically"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -1790,49 +1790,55 @@ SUPREME_FOUNDRY_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fFoundry and Synthesizer Items"
+    - "&fSynthesize items from compressed cores"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_FOUNDRY_II:
-  name: "&bFoundry II"
+  name: "&cAdvanced &bFoundry"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Foundry and Synthesizer Items"
+    - "&fSynthesize items from compressed cores"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_FOUNDRY_III:
-  name: "&bFoundry III"
+  name: "&5Ultimate &bFoundry"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Foundry and Synthesizer Items"
+    - "&fSynthesize items from compressed cores"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
 
 SUPREME_GENERATOR_MOB_ADVANCED:
-  name: "&bGenerator Mob Advanced"
+  name: "&5Ultimate &bMethane Generator"
   type:
     - "&7&oMachine"
+  description:
+    - "&fGenerates 800 j/s from the methane generated by animals"
   stats:
     - "&eBasic Generator"
 
 SUPREME_GENERATOR_MOB_BASIC:
-  name: "&bGenerator Mob Basic"
+  name: "&bMethane Generator"
   type:
     - "&7&oMachine"
+  description:
+    - "&fGenerates 50 j/s from the methane generated by animals"
   stats:
     - "&eBasic Generator"
 
 SUPREME_GENERATOR_MOB_MEDIUM:
-  name: "&bGenerator Mob Medium"
+  name: "&cAdvanced &bMethane Generator"
   type:
     - "&7&oMachine"
+  description:
+    - "&fGenerates 200 j/s from the methane generated by animals"
   stats:
     - "&eBasic Generator"
 
@@ -1856,49 +1862,49 @@ SUPREME_GOLD_QUARRY:
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_HELMET_EPIC:
   name: "&d&lEpic Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Epic helmet of Thornium"
+    - "&f&lAn Epic Helmet Forged from Thornium"
 
 SUPREME_HELMET_LEGENDARY:
   name: "&6&lLegendary Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legendary helmet of Thornium"
+    - "&f&lA Legendary Helmet Forged from Thornium"
 
 SUPREME_HELMET_MAGIC:
   name: "&a&lMagic Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Magic helmet of Thornium"
+    - "&f&lA Magic Helmet Forged from Thornium"
 
 SUPREME_HELMET_RARE:
   name: "&b&lRare Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Rare helmet of Thornium"
+    - "&f&lA Rare Helmet Forged from Thornium"
 
 SUPREME_HELMET_SUPREME:
   name: "&4&lSupreme Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Supreme helmet of Thornium"
+    - "&f&lA Supreme Helmet Forged from Thornium"
 
 SUPREME_HELMET_THORNIUM:
   name: "&f&lThornium Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA helmet of Thornium"
+    - "&f&lA Helmet Forged from Thornium"
 
 SUPREME_IGNIS_GENERATOR:
   name: "&9Ignis Generator"
@@ -1927,49 +1933,49 @@ SUPREME_IRON_QUARRY:
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_LEGGINGS_EPIC:
   name: "&d&lEpic Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Epic leggings of Thornium"
+    - "&f&lAn Epic Pair of Leggings Forged from Thornium"
 
 SUPREME_LEGGINGS_LEGENDARY:
   name: "&6&lLegendary Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legendary leggings of Thornium"
+    - "&f&lA Legendary Pair of Leggings Forged from Thornium"
 
 SUPREME_LEGGINGS_MAGIC:
   name: "&a&lMagic Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Magic leggings of Thornium"
+    - "&f&lA Magic Pair of Leggings Forged from Thornium"
 
 SUPREME_LEGGINGS_RARE:
   name: "&b&lRare Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Rare leggings of Thornium"
+    - "&f&lA Rare Pair of Leggings Forged from Thornium"
 
 SUPREME_LEGGINGS_SUPREME:
   name: "&4&lSupreme Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Supreme leggings of Thornium"
+    - "&f&lA Supreme Pair of Leggings Forged from Thornium"
 
 SUPREME_LEGGINGS_THORNIUM:
   name: "&f&lThornium Leggings"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA leggings of Thornium"
+    - "&f&lA Pair of Leggings Forged from Thornium"
 
 SUPREME_LUMIUM_GENERATOR:
   name: "&9Lumium Generator"
@@ -1990,27 +1996,27 @@ SUPREME_MAGIC_ALTAR_I:
   type:
     - "&7&oMachine"
   description:
-    - "&fCraft Rune and Magical Items"
+    - "&fCraft Runes and Magical Items"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
 
 SUPREME_MAGIC_ALTAR_II:
-  name: "&bMagic Altar II"
+  name: "&cAdvanced &bMagic Altar"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Craft Rune and Magical Items"
+    - "&Craft Runes and Magical Items Fast"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b5.0x"
 
 SUPREME_MAGIC_ALTAR_III:
-  name: "&bMagic Altar III"
+  name: "&5Ultimate &bMagic Altar"
   type:
     - "&7&oMachine"
   description:
-    - "&fAdvanced Craft Rune and Magical Items"
+    - "&fAdvanced Craft Runes and Magical Items Fast"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b15.0x"
@@ -2033,13 +2039,13 @@ SUPREME_MOB_COLLECTOR_MACHINE_I:
     - "&fThis machine allows you to collect "
     - "&fitems from nearby mobs. (4 block)"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
     - "&8⇨ &e⚡ &71000 J Buffer"
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_MOB_COLLECTOR_MACHINE_II:
-  name: "&bMob Collector II"
+  name: "&cAdvanced &bMob Collector"
   type:
     - "&7&oMachine"
   description:
@@ -2052,7 +2058,7 @@ SUPREME_MOB_COLLECTOR_MACHINE_II:
     - "&8⇨ &e⚡ &7100 J/s"
 
 SUPREME_MOB_COLLECTOR_MACHINE_III:
-  name: "&bMob Collector III"
+  name: "&5Ultimate &bMob Collector"
   type:
     - "&7&oMachine"
   description:
@@ -2072,34 +2078,34 @@ SUPREME_MOB_COLLECTOR_TOOL_I:
     - "&8⇨ &e⚡ &750 J per use"
 
 SUPREME_MOB_COLLECTOR_TOOL_II:
-  name: "&6MobTech Collector II"
+  name: "&cAdvanced &6MobTech Collector"
   type:
     - "&7&oTools"
   stats:
     - "&8⇨ &e⚡ &750 J per use"
 
 SUPREME_MOB_COLLECTOR_TOOL_III:
-  name: "&6MobTech Collector III"
+  name: "&5Ultimate &6MobTech Collector"
   type:
     - "&7&oTools"
   stats:
     - "&8⇨ &e⚡ &750 J per use"
 
 MOB_TECH_COLLECTOR_MACHINE:
-  name: "&bMobTech Collector I"
+  name: "&bBasic MobTech Collector"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to collect "
-    - "&fMobTech head nearby mobs. (3 block)"
+    - "&fMobTech heads of nearby mobs. (3 block)"
 
 SUPREME_MOB_TECH_COLLECTOR_MACHINE_II:
-  name: "&bMobTech Collector II"
+  name: "&cAdvanced &bMobTech Collector"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to collect "
-    - "&fMobTech head nearby mobs. (6 block)"
+    - "&fMobTech heads of nearby mobs. (6 block)"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
@@ -2107,12 +2113,12 @@ SUPREME_MOB_TECH_COLLECTOR_MACHINE_II:
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_MOB_TECH_COLLECTOR_MACHINE_III:
-  name: "&bMobTech Collector III"
+  name: "&5Ultimate &bMobTech Collector"
   type:
     - "&7&oMachine"
   description:
     - "&fThis machine allows you to collect "
-    - "&fMobTech head nearby mobs. (9 block)"
+    - "&fMobTech heads of nearby mobs. (9 block)"
   stats:
     - "&4End-Game Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
@@ -2124,7 +2130,7 @@ SUPREME_MULTIBLOCK_CORE:
   type:
     - "&7&oMachine"
   description:
-    - "&7&oYou can craft core here!"
+    - "&7&oYou can compress cores and supreme items here!"
     - "&aMultiBlock Machine"
 
 SUPREME_MULTIBLOCK_GEAR:
@@ -2140,7 +2146,7 @@ SUPREME_MULTIBLOCK_MAGICAL:
   type:
     - "&7&oMachine"
   description:
-    - "&7&oYou can craft magical here!"
+    - "&7&oYou can craft magical items here!"
     - "&aMultiBlock Machine"
 
 SUPREME_PETRIFIER_MACHINE:
@@ -2153,42 +2159,42 @@ SUPREME_PICKAXE_EPIC:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Epic Pickaxe of Thornium"
+    - "&f&lAn Epic Pickaxe Forged from Thornium"
 
 SUPREME_PICKAXE_LEGENDARY:
   name: "&6&lLegendary Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Legendary Pickaxe of Thornium"
+    - "&f&lA Legendary Pickaxe Forged from Thornium"
 
 SUPREME_PICKAXE_MAGIC:
   name: "&a&lMagic Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Magic Pickaxe of Thornium"
+    - "&f&lA Magic Pickaxe Forged from Thornium"
 
 SUPREME_PICKAXE_RARE:
   name: "&b&lRare Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Rare Pickaxe of Thornium"
+    - "&f&lA Rare Pickaxe Forged from Thornium"
 
 SUPREME_PICKAXE_SUPREME:
   name: "&4&lSupreme Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Supreme Pickaxe of Thornium"
+    - "&f&lA Supreme Pickaxe Forged from Thornium"
 
 SUPREME_PICKAXE_THORNIUM:
   name: "&f&lThornium Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Pickaxe of Thornium"
+    - "&f&lA Pickaxe Forged from Thornium"
 
 SUPREME_PLATINUM_PLATE:
   name: "&aPlatinum Plate"
@@ -2205,84 +2211,84 @@ SUPREME_SHIELD_EPIC:
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Epic Shield of Thornium"
+    - "&f&lAn Epic Shield Forged from Thornium"
 
 SUPREME_SHIELD_LEGENDARY:
   name: "&6&lLegendary Shield"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Legendary Shield of Thornium"
+    - "&f&lA Legendary Shield Forged from Thornium"
 
 SUPREME_SHIELD_MAGIC:
   name: "&a&lMagic Shield"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Magic Shield of Thornium"
+    - "&f&lA Magic Shield Forged from Thornium"
 
 SUPREME_SHIELD_RARE:
   name: "&b&lRare Shield"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Rare Shield of Thornium"
+    - "&f&lA Rare Shield Forged from Thornium"
 
 SUPREME_SHIELD_SUPREME:
   name: "&4&lSupreme Shield"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Supreme Shield of Thornium"
+    - "&f&lA Supreme Shield Forged from Thornium"
 
 SUPREME_SHIELD_THORNIUM:
   name: "&f&lThornium Shield"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Shield of Thornium"
+    - "&f&lA Shield Forged from Thornium"
 
 SUPREME_SHOVEL_EPIC:
   name: "&d&lEpic Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Epic Shovel of Thornium"
+    - "&f&lAn Epic Shovel Forged from Thornium"
 
 SUPREME_SHOVEL_LEGENDARY:
   name: "&6&lLegendary Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Legendary Shovel of Thornium"
+    - "&f&lA Legendary Shovel Forged from Thornium"
 
 SUPREME_SHOVEL_MAGIC:
   name: "&a&lMagic Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Magic Shovel of Thornium"
+    - "&f&lA Magic Shovel Forged from Thornium"
 
 SUPREME_SHOVEL_RARE:
   name: "&b&lRare Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Rare Shovel of Thornium"
+    - "&f&lA Rare Shovel Forged from Thornium"
 
 SUPREME_SHOVEL_SUPREME:
   name: "&4&lSupreme Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Supreme Shovel of Thornium"
+    - "&f&lA Supreme Shovel Forged from Thornium"
 
 SUPREME_SHOVEL_THORNIUM:
   name: "&f&lThornium Shovel"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Shovel of Thornium"
+    - "&f&lA Shovel Forged from Thornium"
 
 SUPREME_STAINLESS_MACHINE:
   name: "&aStainless Machine"
@@ -2294,7 +2300,7 @@ SUPREME_STONE_QUARRY:
   type:
     - "&7&oMachine"
   stats:
-    - "&aMedium Machine"
+    - "&cAdvanced Machine"
 
 SUPREME_SUPREME:
   name: "&aSupreme"
@@ -2323,56 +2329,56 @@ SUPREME_SUPREME_NUGGET:
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Quarry Nugget Supreme"
+    - "&7From the Supreme Quarry"
 
 SUPREME_SUPREME_NUGGETS_QUARRY:
-  name: "&eNuggets of Supreme Quarry"
+  name: "&eSupreme Quarry"
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_SWORD_EPIC:
   name: "&d&lEpic Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Epic Sword of Thornium"
+    - "&f&lAn Epic Sword Forged from Thornium"
 
 SUPREME_SWORD_LEGENDARY:
   name: "&6&lLegendary Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Legendary Sword of Thornium"
+    - "&f&lA Legendary Sword Forged from Thornium"
 
 SUPREME_SWORD_MAGIC:
   name: "&a&lMagic Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Magic Sword of Thornium"
+    - "&f&lA Magic Sword Forged from Thornium"
 
 SUPREME_SWORD_RARE:
   name: "&b&lRare Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Rare Sword of Thornium"
+    - "&f&lA Rare Sword Forged from Thornium"
 
 SUPREME_SWORD_SUPREME:
   name: "&4&lSupreme Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Supreme Sword of Thornium"
+    - "&f&lA Supreme Sword Forged from Thornium"
 
 SUPREME_SWORD_THORNIUM:
   name: "&f&lThornium Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Sword of Thornium"
+    - "&f&lA Sword Forged from Thornium"
 
 SUPREME_SYNTHETIC_AMETHYST:
   name: "&aSynthetic Amethyst"
@@ -2389,39 +2395,39 @@ SUPREME_TECH_GENERATOR:
   type:
     - "&7&oMachine"
   description:
-    - "&fUsing power and bees/golem/zombie, "
+    - "&fUsing power and bees/golems/zombies, "
     - "&fslowly generates \"
       + \"materials."
   stats:
     - "&4End-Game Machine"
 
 SUPREME_TECH_MUTATION_I:
-  name: "&bTech Mutation"
+  name: "&bTech Mutator"
   type:
     - "&7&oMachine"
   description:
-    - "&fUse generator mutation "
+    - "&fUse Tech Mutation "
     - "&fto progress to higher levels"
   stats:
     - "&4End-Game Machine"
 
 SUPREME_TECH_MUTATION_II:
-  name: "&bTech Mutation II"
+  name: "&cAdvanced &bTech Mutator"
   type:
     - "&7&oMachine"
   description:
-    - "&fUse generator mutation "
+    - "&fUse Tech Mutation "
     - "&fto progress to higher levels"
     - "&fChance factor multiplied by 2x"
   stats:
     - "&4End-Game Machine"
 
 SUPREME_TECH_MUTATION_III:
-  name: "&bTech Mutation III"
+  name: "&5Ultimate &bTech Mutator"
   type:
     - "&7&oMachine"
   description:
-    - "&fUse generator mutation "
+    - "&fUse Tech Mutation "
     - "&fto progress to higher levels"
     - "&fChance factor multiplied by 4x"
   stats:
@@ -2439,7 +2445,7 @@ SUPREME_TECH_ROBOTIC:
     - "&4End-Game Machine"
 
 SUPREME_TECH_ROBOTIC_II:
-  name: "&bTech Robotic II"
+  name: "&cAdvanced &bTech Robotic"
   type:
     - "&7&oMachine"
   description:
@@ -2450,7 +2456,7 @@ SUPREME_TECH_ROBOTIC_II:
     - "&4End-Game Machine"
 
 SUPREME_TECH_ROBOTIC_III:
-  name: "&bTech Robotic III"
+  name: "&5Ultimate &bTech Robotic"
   type:
     - "&7&oMachine"
   description:
@@ -2470,14 +2476,14 @@ SUPREME_THORNIUM_BIT:
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Quarry Thornium"
+    - "&7From the Thornium Quarry"
 
 SUPREME_THORNIUM_BIT_SYNTHETIC:
-  name: "&aThornium Bit Synthetic"
+  name: "&aSynthetic Thornium Bit"
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Bit"
+    - "&7Made from the Thornium Bit"
 
 SUPREME_THORNIUM_CAPACITOR:
   name: "&9Thornium Capacitor"
@@ -2492,28 +2498,28 @@ SUPREME_THORNIUM_CARBONADO:
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Ingot"
+    - "&7Thornium-Carbonado alloy"
 
 SUPREME_THORNIUM_DUST:
   name: "&aThornium Dust"
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Bit"
+    - "&7Compressed Thornium Bits"
 
 SUPREME_THORNIUM_DUST_SYNTHETIC:
   name: "&aThornium Dust Synthetic"
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Dust"
+    - "&7Synthetic alloy of Thornium Dust"
 
 SUPREME_THORNIUM_ENERGIZED:
-  name: "&aThornium Energized"
+  name: "&aEnergized Thornium"
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Ingot"
+    - "&7An energetic alloy of Thornium"
 
 SUPREME_THORNIUM_GENERATOR:
   name: "&9Thornium Generator"
@@ -2527,35 +2533,35 @@ SUPREME_THORNIUM_INGOT:
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Dust"
+    - "&7Compressed from Thornium Dust"
 
 SUPREME_THORNIUM_INGOT_SYNTHETIC:
   name: "&aThornium Ingot Synthetic"
   type:
     - "&7&oEnd-Game Components"
   description:
-    - "&7From the Thornium Ingot"
+    - "&7Synthetic alloy of Thornium"
 
 SUPREME_THORNIUM_QUARRY:
   name: "&eThornium Quarry"
   type:
     - "&7&oMachine"
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
 
 SUPREME_TITANIUM_AXE:
   name: "&f&lTitanium Axe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Axe of Titanium"
+    - "&f&lAn Axe Forged from Titanium"
 
 SUPREME_TITANIUM_BOOTS:
   name: "&f&lTitanium Boots"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Boots of Titanium"
+    - "&f&lA Pair of Boots Forged from Titanium"
 
 SUPREME_TITANIUM_CAPACITOR:
   name: "&9Titanium Capacitor"
@@ -2570,28 +2576,28 @@ SUPREME_TITANIUM_CHESTPLATE:
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Chestplate of Titanium"
+    - "&f&lA Chestplate Forged from Titanium"
 
 SUPREME_TITANIUM_HELMET:
   name: "&f&lTitanium Helmet"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Helmet of Titanium"
+    - "&f&lA Helmet Forged from Titanium"
 
 SUPREME_TITANIUM_LEGGINGS:
   name: "&f&lTitanium Legging"
   type:
     - "&7&oArmor"
   description:
-    - "&f&lA Legging of Titanium"
+    - "&f&lA Pair of Leggings Forged from Titanium"
 
 SUPREME_TITANIUM_PICKAXE:
   name: "&f&lTitanium Pickaxe"
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Pickaxe of Titanium"
+    - "&f&lA Pickaxe Forged from Titanium"
 
 SUPREME_TITANIUM_PLATE:
   name: "&aTitanium Plate"
@@ -2603,14 +2609,14 @@ SUPREME_TITANIUM_SHOVEL:
   type:
     - "&7&oTools"
   description:
-    - "&f&lA Shovel of Titanium"
+    - "&f&lA Shovel Forged from Titanium"
 
 SUPREME_TITANIUM_SWORD:
   name: "&f&lTitanium Sword"
   type:
     - "&7&oWeapons"
   description:
-    - "&f&lA Sword of Titanium"
+    - "&f&lA Sword Forged from Titanium"
 
 SUPREME_VENTUS_GENERATOR:
   name: "&9Ventus Generator"
@@ -2627,13 +2633,13 @@ SUPREME_VIRTUAL_AQUARIUM_I:
     - "&fThis machine allows you to collect "
     - "&f items that are collected at sea."
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
     - "&8⇨ &e⚡ &71000 J Buffer"
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_VIRTUAL_AQUARIUM_II:
-  name: "&bVirtual Aquarium II"
+  name: "&cAdvanced &bVirtual Aquarium"
   type:
     - "&7&oMachine"
   description:
@@ -2646,7 +2652,7 @@ SUPREME_VIRTUAL_AQUARIUM_II:
     - "&8⇨ &e⚡ &7100 J/s"
 
 SUPREME_VIRTUAL_AQUARIUM_III:
-  name: "&bVirtual Aquarium III"
+  name: "&5Ultimate &bVirtual Aquarium"
   type:
     - "&7&oMachine"
   description:
@@ -2666,13 +2672,13 @@ SUPREME_VIRTUAL_GARDEN_I:
     - "&fThis machine allows you to"
     - "&fcultivate some resources."
   stats:
-    - "&6Advanced Machine"
+    - "&5Ultimate Machine"
     - "&8⇨ &b⚡ &7Speed: &b1.0x"
     - "&8⇨ &e⚡ &71000 J Buffer"
     - "&8⇨ &e⚡ &720 J/s"
 
 SUPREME_VIRTUAL_GARDEN_II:
-  name: "&bVirtual Garden II"
+  name: "&cAdvanced &bVirtual Garden"
   type:
     - "&7&oMachine"
   description:
@@ -2685,7 +2691,7 @@ SUPREME_VIRTUAL_GARDEN_II:
     - "&8⇨ &e⚡ &7100 J/s"
 
 SUPREME_VIRTUAL_GARDEN_III:
-  name: "&bVirtual Garden III"
+  name: "&5Ultimate &bVirtual Garden"
   type:
     - "&7&oMachine"
   description:
