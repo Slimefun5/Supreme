@@ -241,7 +241,7 @@ public class SupremeComponents {
 
   public static final SlimefunItemStack EMPTY_MOBTECH = new SupremeItemStack("SUPREME_EMPTY_MOBTECH", MaterialCompat.safe(XMaterial.FIRE_CHARGE));
   public static final ItemStack[] RECIPE_EMPTY_MOBTECH = new ItemStack[]{SlimefunItems.MAGIC_LUMP_2.item(),
-      SlimefunItems.STONE_CHUNK.item(), SlimefunItems.ENDER_LUMP_2.item(), null, null, null, null, null, null};
+      SlimefunItems.PLUTONIUM.item(), SlimefunItems.ENDER_LUMP_2.item(), null, null, null, null, null, null};
 
   public static final SlimefunItemStack GENE_BERSERK = new SupremeItemStack("SUPREME_GENE_BERSERK", MaterialCompat.safe(XMaterial.FIRE_CORAL));
 
