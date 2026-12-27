@@ -152,6 +152,7 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
     list.add(RECIPE_FORGE_MAGICAL_BLISTERING_INGOT_3);
     list.add(RECIPE_FORGE_MAGICAL_STEEL_PLATE);
     list.add(RECIPE_FORGE_MAGICAL_REINFORCED_PLATE);
+    list.add(RECIPE_FORGE_MAGICAL_ANCIENT_RUNE_FIRE);
     return list;
   }
 
