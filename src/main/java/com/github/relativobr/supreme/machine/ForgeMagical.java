@@ -111,7 +111,7 @@ public class ForgeMagical extends SimpleItemWithLargeContainerMachine {
       new SlimefunItemStack(SlimefunItems.REINFORCED_ALLOY_INGOT, 32).item(),
       new SlimefunItemStack(SlimefunItems.REINFORCED_PLATE, 4).item());
   public static final AbstractItemRecipe RECIPE_FORGE_MAGICAL_ANCIENT_RUNE_FIRE = new AbstractItemRecipe(
-      new SlimefunItemStack(SlimefunItems.ANCIENT_RUNE_EARTH, 32).item(), new SlimefunItemStack(SlimefunItems.ANCIENT_RUNE_FIRE, 16).item());
+      new SlimefunItemStack(SlimefunItems.EARTH_RUNE, 32).item(), new SlimefunItemStack(SlimefunItems.FIRE_RUNE, 16).item());
 
   public ForgeMagical(ItemGroup category, SlimefunItemStack item, RecipeType recipeType, ItemStack[] recipe) {
     super(category, item, recipeType, recipe);
