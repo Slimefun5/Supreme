@@ -46,4 +46,8 @@ public class SupremeCoreBlock {
   public static final SlimefunItemStack RESOURCE_CORE_SNOW = new SupremeItemStack("SUPREME_CORE_SNOW", "5dd6fe267a418dcc7f37a8f76855b5328b1303897b342a107cf162f14fe3d");
   public static final CustomCoreRecipe RECIPE_RESOURCE_CORE_SNOW = new CustomCoreRecipe(RESOURCE_CORE_SNOW,
       MaterialCompat.safe(XMaterial.SNOW_BLOCK));
+
+  public static final SlimefunItemStack RESOURCE_CORE_STAIRS = new SupremeItemStack("SUPREME_CORE_STAIRS", "454d9c488c3fbde5454e38619f9cc5b5ba8c6c0186f8aa1da60900fcbc3ea6");
+  public static final CustomCoreRecipe RECIPE_RESOURCE_CORE_STAIRS = new CustomCoreRecipe(RESOURCE_CORE_STAIRS,
+      MaterialCompat.safe(XMaterial.STONE_BRICK_STAIRS));
 }
