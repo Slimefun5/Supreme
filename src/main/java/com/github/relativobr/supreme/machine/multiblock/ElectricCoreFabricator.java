@@ -111,6 +111,7 @@ public class ElectricCoreFabricator extends GenericMachine {
     list.add(addRecipe(SupremeCoreAlloy.RECIPE_RESOURCE_CORE_DIAMOND));
     list.add(addRecipe(SupremeCoreAlloy.RECIPE_RESOURCE_CORE_EMERALD));
     list.add(addRecipe(SupremeCoreAlloy.RECIPE_RESOURCE_CORE_NETHERITE));
+    list.add(addRecipe(SupremeCoreAlloy.RECIPE_RESOURCE_CORE_STAIRS));
     return list;
   }
 
