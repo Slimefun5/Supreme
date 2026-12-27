@@ -65,7 +65,7 @@ public class TechMutation extends SimpleItemContainerMachine implements Radioact
   public static final List<MobTechMutationGeneric> recipes = new ArrayList<>();
   private Map<Block, MobTechMutationGeneric> processing = new HashMap<Block, MobTechMutationGeneric>();
   private Map<Block, Integer> progressTime = new HashMap<Block, Integer>();
-  private int speed = 1;
+  private int speed = 4;
   private int upgradeLuck = 1;
   public TechMutation(SlimefunItemStack item, ItemStack[] recipe) {
     super(ItemGroups.MACHINES_CATEGORY, item, RecipeType.ENHANCED_CRAFTING_TABLE, recipe);
